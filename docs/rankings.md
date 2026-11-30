@@ -2,45 +2,45 @@
 
 Ranking over full-catalogue metadata; components, research code and assistants only show maintenance metrics and are not interchangeable. Every view first tiers by maintenance status, then sorts by that view's metric in descending order; ties fall back to stars, then repository name, for a stable order.
 
-Snapshot: 2026-11-29T08:50:09+00:00. The formula and field definitions are in [methodology.md](methodology.md).
+Snapshot: 2026-11-30T09:55:05+00:00. The formula and field definitions are in [methodology.md](methodology.md).
 
 
 ## Star priority
 
 | Project | Category | Maintenance tier | Stars | 90-day commits | Last commit UTC |
 | --- | --- | --- | --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 395,422 | 48575 | 2026-11-29 |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 288,549 | 15123 | 2026-11-28 |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 266,857 | 51339 | 2026-11-29 |
-| [Pi](https://github.com/earendil-works/pi) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 124,600 | 2856 | 2026-11-29 |
-| [Browser Use](https://github.com/browser-use/browser-use) | Computer and browser control components | Commits within the last 90 days | 122,316 | 923 | 2026-11-27 |
-| [nanobot](https://github.com/HKUDS/nanobot) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 50,426 | 1203 | 2026-11-28 |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 33,646 | 1044 | 2026-11-29 |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 31,179 | 504 | 2026-11-27 |
-| [Page Agent](https://github.com/alibaba/page-agent) | Computer and browser control components | Commits within the last 90 days | 29,778 | 40 | 2026-11-18 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 28,910 | 13480 | 2026-11-29 |
-| [Agent Zero](https://github.com/agent0ai/agent-zero) | Workspace and context assistants | Commits within the last 90 days | 20,025 | 434 | 2026-11-20 |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | Workspace and context assistants | Commits within the last 90 days | 13,946 | 1590 | 2026-11-29 |
-| [IronClaw](https://github.com/nearai/ironclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 12,718 | 32 | 2026-09-10 |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | Computer and browser control components | Commits within the last 90 days | 12,279 | 189 | 2026-11-29 |
-| [Rakazo](https://github.com/elie222/rakazo) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 10,153 | 4749 | 2026-11-29 |
-| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | Proactive plugins and scheduling extensions | Commits within the last 90 days | 9,261 | 5260 | 2026-11-28 |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | Workspace and context assistants | Commits within the last 90 days | 7,211 | 905 | 2026-11-29 |
-| [OpenFuse](https://github.com/CopilotKit/openfuse) | Workspace and context assistants | Commits within the last 90 days | 6,610 | 147 | 2026-11-25 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | Workspace and context assistants | Commits within the last 90 days | 5,044 | 945 | 2026-11-25 |
-| [Letta Code](https://github.com/letta-ai/letta-code) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 3,931 | 968 | 2026-11-28 |
-| [nanoMuse](https://github.com/nano-muse/nanoMuse) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 3,778 | 2849 | 2026-11-28 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 395,450 | 48625 | 2026-11-30 |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 289,049 | 14997 | 2026-11-28 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 267,123 | 51014 | 2026-11-30 |
+| [Pi](https://github.com/earendil-works/pi) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 124,813 | 3096 | 2026-11-30 |
+| [Browser Use](https://github.com/browser-use/browser-use) | Computer and browser control components | Commits within the last 90 days | 122,384 | 921 | 2026-11-30 |
+| [nanobot](https://github.com/HKUDS/nanobot) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 50,457 | 1200 | 2026-11-30 |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 33,655 | 1071 | 2026-11-30 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 31,187 | 494 | 2026-11-27 |
+| [Page Agent](https://github.com/alibaba/page-agent) | Computer and browser control components | Commits within the last 90 days | 29,779 | 40 | 2026-11-18 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 29,204 | 13457 | 2026-11-29 |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | Workspace and context assistants | Commits within the last 90 days | 20,029 | 432 | 2026-11-20 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | Workspace and context assistants | Commits within the last 90 days | 14,049 | 1588 | 2026-11-30 |
+| [IronClaw](https://github.com/nearai/ironclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 12,718 | 28 | 2026-09-10 |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | Computer and browser control components | Commits within the last 90 days | 12,324 | 192 | 2026-11-30 |
+| [Rakazo](https://github.com/elie222/rakazo) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 10,295 | 4842 | 2026-11-30 |
+| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | Proactive plugins and scheduling extensions | Commits within the last 90 days | 9,390 | 5774 | 2026-11-29 |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | Workspace and context assistants | Commits within the last 90 days | 7,224 | 917 | 2026-11-30 |
+| [OpenFuse](https://github.com/CopilotKit/openfuse) | Workspace and context assistants | Commits within the last 90 days | 6,615 | 147 | 2026-11-25 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | Workspace and context assistants | Commits within the last 90 days | 5,052 | 922 | 2026-11-25 |
+| [Letta Code](https://github.com/letta-ai/letta-code) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 3,939 | 970 | 2026-11-30 |
+| [nanoMuse](https://github.com/nano-muse/nanoMuse) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 3,806 | 2863 | 2026-11-30 |
 | [OSWorld](https://github.com/xlang-ai/OSWorld) | Research implementations and evaluation code | Commits within the last 90 days | 3,279 | 217 | 2026-11-29 |
-| [Moltis](https://github.com/moltis-org/moltis) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 2,990 | 46 | 2026-10-23 |
-| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | Workspace and context assistants | Commits within the last 90 days | 2,169 | 92 | 2026-11-24 |
-| [Comma](https://github.com/AFK-surf/Comma) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 754 | 14 | 2026-11-28 |
+| [Moltis](https://github.com/moltis-org/moltis) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 2,991 | 40 | 2026-10-23 |
+| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | Workspace and context assistants | Commits within the last 90 days | 2,178 | 92 | 2026-11-24 |
+| [Comma](https://github.com/AFK-surf/Comma) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 767 | 17 | 2026-11-30 |
 | [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | Research implementations and evaluation code | Commits within the last 90 days | 83 | 1 | 2026-11-13 |
-| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | Research implementations and evaluation code | Commits within the last 90 days | 78 | 1 | 2026-10-13 |
+| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | Research implementations and evaluation code | Commits within the last 90 days | 79 | 1 | 2026-10-13 |
 | [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | Proactive plugins and scheduling extensions | Commits within the last 90 days | 18 | 87 | 2026-10-26 |
 | [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) | Research implementations and evaluation code | Commits within the last 90 days | 16 | 6 | 2026-10-22 |
-| [Khoj](https://github.com/khoj-ai/khoj) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 38,282 | 0 | 2026-08-02 |
-| [PicoClaw](https://github.com/sipeed/picoclaw) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 30,178 | 0 | 2026-08-19 |
-| [MineContext](https://github.com/volcengine/MineContext) | Workspace and context assistants | No commits for 91–365 days | 5,559 | 0 | 2026-05-07 |
+| [Khoj](https://github.com/khoj-ai/khoj) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 38,293 | 0 | 2026-08-02 |
+| [PicoClaw](https://github.com/sipeed/picoclaw) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 30,181 | 0 | 2026-08-19 |
+| [MineContext](https://github.com/volcengine/MineContext) | Workspace and context assistants | No commits for 91–365 days | 5,560 | 0 | 2026-05-07 |
 | [ProactiveAgent](https://github.com/thunlp/ProactiveAgent) | Research implementations and evaluation code | No commits for 91–365 days | 698 | 0 | 2026-05-12 |
 | [rho](https://github.com/mikeyobrien/rho) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 378 | 0 | 2026-05-26 |
 | [PASK](https://github.com/xzf-thu/Pask) | Research implementations and evaluation code | No commits for 91–365 days | 220 | 0 | 2026-04-17 |
@@ -50,7 +50,7 @@ Snapshot: 2026-11-29T08:50:09+00:00. The formula and field definitions are in [m
 | [ProactiveBench (MLLM)](https://github.com/tdemin16/proactivebench) | Research implementations and evaluation code | No commits for 91–365 days | 32 | 0 | 2026-06-22 |
 | [Pulse](https://github.com/Hypostas/pulse) | Proactive plugins and scheduling extensions | No commits for 91–365 days | 4 | 0 | 2026-07-06 |
 | [Mame](https://github.com/maikunari/mame) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 0 | 0 | 2026-08-21 |
-| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | Computer and browser control components | Archived / historical | 39,598 | 8 | 2026-10-09 |
+| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | Computer and browser control components | Archived / historical | 39,595 | 8 | 2026-10-09 |
 | [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | Proactive plugins and scheduling extensions | Archived / historical | 673 | 0 | 2026-08-17 |
 | [LettaBot](https://github.com/letta-ai/lettabot) | Historical and migration projects | Archived / historical | 327 | 0 | 2026-05-03 |
 
@@ -58,38 +58,38 @@ Snapshot: 2026-11-29T08:50:09+00:00. The formula and field definitions are in [m
 
 | Project | Category | Maintenance tier | Stars | 90-day commits | Last commit UTC |
 | --- | --- | --- | --- | --- | --- |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 266,857 | 51339 | 2026-11-29 |
-| [OpenClaw](https://github.com/openclaw/openclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 395,422 | 48575 | 2026-11-29 |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 288,549 | 15123 | 2026-11-28 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 28,910 | 13480 | 2026-11-29 |
-| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | Proactive plugins and scheduling extensions | Commits within the last 90 days | 9,261 | 5260 | 2026-11-28 |
-| [Rakazo](https://github.com/elie222/rakazo) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 10,153 | 4749 | 2026-11-29 |
-| [Pi](https://github.com/earendil-works/pi) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 124,600 | 2856 | 2026-11-29 |
-| [nanoMuse](https://github.com/nano-muse/nanoMuse) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 3,778 | 2849 | 2026-11-28 |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | Workspace and context assistants | Commits within the last 90 days | 13,946 | 1590 | 2026-11-29 |
-| [nanobot](https://github.com/HKUDS/nanobot) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 50,426 | 1203 | 2026-11-28 |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 33,646 | 1044 | 2026-11-29 |
-| [Letta Code](https://github.com/letta-ai/letta-code) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 3,931 | 968 | 2026-11-28 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | Workspace and context assistants | Commits within the last 90 days | 5,044 | 945 | 2026-11-25 |
-| [Browser Use](https://github.com/browser-use/browser-use) | Computer and browser control components | Commits within the last 90 days | 122,316 | 923 | 2026-11-27 |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | Workspace and context assistants | Commits within the last 90 days | 7,211 | 905 | 2026-11-29 |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 31,179 | 504 | 2026-11-27 |
-| [Agent Zero](https://github.com/agent0ai/agent-zero) | Workspace and context assistants | Commits within the last 90 days | 20,025 | 434 | 2026-11-20 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 267,123 | 51014 | 2026-11-30 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 395,450 | 48625 | 2026-11-30 |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 289,049 | 14997 | 2026-11-28 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 29,204 | 13457 | 2026-11-29 |
+| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | Proactive plugins and scheduling extensions | Commits within the last 90 days | 9,390 | 5774 | 2026-11-29 |
+| [Rakazo](https://github.com/elie222/rakazo) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 10,295 | 4842 | 2026-11-30 |
+| [Pi](https://github.com/earendil-works/pi) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 124,813 | 3096 | 2026-11-30 |
+| [nanoMuse](https://github.com/nano-muse/nanoMuse) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 3,806 | 2863 | 2026-11-30 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | Workspace and context assistants | Commits within the last 90 days | 14,049 | 1588 | 2026-11-30 |
+| [nanobot](https://github.com/HKUDS/nanobot) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 50,457 | 1200 | 2026-11-30 |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 33,655 | 1071 | 2026-11-30 |
+| [Letta Code](https://github.com/letta-ai/letta-code) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 3,939 | 970 | 2026-11-30 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | Workspace and context assistants | Commits within the last 90 days | 5,052 | 922 | 2026-11-25 |
+| [Browser Use](https://github.com/browser-use/browser-use) | Computer and browser control components | Commits within the last 90 days | 122,384 | 921 | 2026-11-30 |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | Workspace and context assistants | Commits within the last 90 days | 7,224 | 917 | 2026-11-30 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 31,187 | 494 | 2026-11-27 |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | Workspace and context assistants | Commits within the last 90 days | 20,029 | 432 | 2026-11-20 |
 | [OSWorld](https://github.com/xlang-ai/OSWorld) | Research implementations and evaluation code | Commits within the last 90 days | 3,279 | 217 | 2026-11-29 |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | Computer and browser control components | Commits within the last 90 days | 12,279 | 189 | 2026-11-29 |
-| [OpenFuse](https://github.com/CopilotKit/openfuse) | Workspace and context assistants | Commits within the last 90 days | 6,610 | 147 | 2026-11-25 |
-| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | Workspace and context assistants | Commits within the last 90 days | 2,169 | 92 | 2026-11-24 |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | Computer and browser control components | Commits within the last 90 days | 12,324 | 192 | 2026-11-30 |
+| [OpenFuse](https://github.com/CopilotKit/openfuse) | Workspace and context assistants | Commits within the last 90 days | 6,615 | 147 | 2026-11-25 |
+| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | Workspace and context assistants | Commits within the last 90 days | 2,178 | 92 | 2026-11-24 |
 | [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | Proactive plugins and scheduling extensions | Commits within the last 90 days | 18 | 87 | 2026-10-26 |
-| [Moltis](https://github.com/moltis-org/moltis) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 2,990 | 46 | 2026-10-23 |
-| [Page Agent](https://github.com/alibaba/page-agent) | Computer and browser control components | Commits within the last 90 days | 29,778 | 40 | 2026-11-18 |
-| [IronClaw](https://github.com/nearai/ironclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 12,718 | 32 | 2026-09-10 |
-| [Comma](https://github.com/AFK-surf/Comma) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 754 | 14 | 2026-11-28 |
+| [Page Agent](https://github.com/alibaba/page-agent) | Computer and browser control components | Commits within the last 90 days | 29,779 | 40 | 2026-11-18 |
+| [Moltis](https://github.com/moltis-org/moltis) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 2,991 | 40 | 2026-10-23 |
+| [IronClaw](https://github.com/nearai/ironclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 12,718 | 28 | 2026-09-10 |
+| [Comma](https://github.com/AFK-surf/Comma) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 767 | 17 | 2026-11-30 |
 | [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) | Research implementations and evaluation code | Commits within the last 90 days | 16 | 6 | 2026-10-22 |
 | [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | Research implementations and evaluation code | Commits within the last 90 days | 83 | 1 | 2026-11-13 |
-| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | Research implementations and evaluation code | Commits within the last 90 days | 78 | 1 | 2026-10-13 |
-| [Khoj](https://github.com/khoj-ai/khoj) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 38,282 | 0 | 2026-08-02 |
-| [PicoClaw](https://github.com/sipeed/picoclaw) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 30,178 | 0 | 2026-08-19 |
-| [MineContext](https://github.com/volcengine/MineContext) | Workspace and context assistants | No commits for 91–365 days | 5,559 | 0 | 2026-05-07 |
+| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | Research implementations and evaluation code | Commits within the last 90 days | 79 | 1 | 2026-10-13 |
+| [Khoj](https://github.com/khoj-ai/khoj) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 38,293 | 0 | 2026-08-02 |
+| [PicoClaw](https://github.com/sipeed/picoclaw) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 30,181 | 0 | 2026-08-19 |
+| [MineContext](https://github.com/volcengine/MineContext) | Workspace and context assistants | No commits for 91–365 days | 5,560 | 0 | 2026-05-07 |
 | [ProactiveAgent](https://github.com/thunlp/ProactiveAgent) | Research implementations and evaluation code | No commits for 91–365 days | 698 | 0 | 2026-05-12 |
 | [rho](https://github.com/mikeyobrien/rho) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 378 | 0 | 2026-05-26 |
 | [PASK](https://github.com/xzf-thu/Pask) | Research implementations and evaluation code | No commits for 91–365 days | 220 | 0 | 2026-04-17 |
@@ -99,7 +99,7 @@ Snapshot: 2026-11-29T08:50:09+00:00. The formula and field definitions are in [m
 | [ProactiveBench (MLLM)](https://github.com/tdemin16/proactivebench) | Research implementations and evaluation code | No commits for 91–365 days | 32 | 0 | 2026-06-22 |
 | [Pulse](https://github.com/Hypostas/pulse) | Proactive plugins and scheduling extensions | No commits for 91–365 days | 4 | 0 | 2026-07-06 |
 | [Mame](https://github.com/maikunari/mame) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 0 | 0 | 2026-08-21 |
-| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | Computer and browser control components | Archived / historical | 39,598 | 8 | 2026-10-09 |
+| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | Computer and browser control components | Archived / historical | 39,595 | 8 | 2026-10-09 |
 | [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | Proactive plugins and scheduling extensions | Archived / historical | 673 | 0 | 2026-08-17 |
 | [LettaBot](https://github.com/letta-ai/lettabot) | Historical and migration projects | Archived / historical | 327 | 0 | 2026-05-03 |
 
@@ -107,47 +107,47 @@ Snapshot: 2026-11-29T08:50:09+00:00. The formula and field definitions are in [m
 
 | Project | Category | Maintenance tier | Stars | 90-day commits | Last commit UTC |
 | --- | --- | --- | --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 395,422 | 48575 | 2026-11-29 |
-| [Rakazo](https://github.com/elie222/rakazo) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 10,153 | 4749 | 2026-11-29 |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 266,857 | 51339 | 2026-11-29 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 28,910 | 13480 | 2026-11-29 |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 33,646 | 1044 | 2026-11-29 |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | Workspace and context assistants | Commits within the last 90 days | 7,211 | 905 | 2026-11-29 |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | Workspace and context assistants | Commits within the last 90 days | 13,946 | 1590 | 2026-11-29 |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | Computer and browser control components | Commits within the last 90 days | 12,279 | 189 | 2026-11-29 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 395,450 | 48625 | 2026-11-30 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 267,123 | 51014 | 2026-11-30 |
+| [Rakazo](https://github.com/elie222/rakazo) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 10,295 | 4842 | 2026-11-30 |
+| [Pi](https://github.com/earendil-works/pi) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 124,813 | 3096 | 2026-11-30 |
+| [Comma](https://github.com/AFK-surf/Comma) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 767 | 17 | 2026-11-30 |
+| [Letta Code](https://github.com/letta-ai/letta-code) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 3,939 | 970 | 2026-11-30 |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | Workspace and context assistants | Commits within the last 90 days | 7,224 | 917 | 2026-11-30 |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 33,655 | 1071 | 2026-11-30 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | Workspace and context assistants | Commits within the last 90 days | 14,049 | 1588 | 2026-11-30 |
+| [Browser Use](https://github.com/browser-use/browser-use) | Computer and browser control components | Commits within the last 90 days | 122,384 | 921 | 2026-11-30 |
+| [nanobot](https://github.com/HKUDS/nanobot) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 50,457 | 1200 | 2026-11-30 |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | Computer and browser control components | Commits within the last 90 days | 12,324 | 192 | 2026-11-30 |
+| [nanoMuse](https://github.com/nano-muse/nanoMuse) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 3,806 | 2863 | 2026-11-30 |
+| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | Proactive plugins and scheduling extensions | Commits within the last 90 days | 9,390 | 5774 | 2026-11-29 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 29,204 | 13457 | 2026-11-29 |
 | [OSWorld](https://github.com/xlang-ai/OSWorld) | Research implementations and evaluation code | Commits within the last 90 days | 3,279 | 217 | 2026-11-29 |
-| [Pi](https://github.com/earendil-works/pi) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 124,600 | 2856 | 2026-11-29 |
-| [Letta Code](https://github.com/letta-ai/letta-code) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 3,931 | 968 | 2026-11-28 |
-| [nanobot](https://github.com/HKUDS/nanobot) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 50,426 | 1203 | 2026-11-28 |
-| [Comma](https://github.com/AFK-surf/Comma) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 754 | 14 | 2026-11-28 |
-| [nanoMuse](https://github.com/nano-muse/nanoMuse) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 3,778 | 2849 | 2026-11-28 |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 288,549 | 15123 | 2026-11-28 |
-| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | Proactive plugins and scheduling extensions | Commits within the last 90 days | 9,261 | 5260 | 2026-11-28 |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 31,179 | 504 | 2026-11-27 |
-| [Browser Use](https://github.com/browser-use/browser-use) | Computer and browser control components | Commits within the last 90 days | 122,316 | 923 | 2026-11-27 |
-| [OpenFuse](https://github.com/CopilotKit/openfuse) | Workspace and context assistants | Commits within the last 90 days | 6,610 | 147 | 2026-11-25 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | Workspace and context assistants | Commits within the last 90 days | 5,044 | 945 | 2026-11-25 |
-| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | Workspace and context assistants | Commits within the last 90 days | 2,169 | 92 | 2026-11-24 |
-| [Agent Zero](https://github.com/agent0ai/agent-zero) | Workspace and context assistants | Commits within the last 90 days | 20,025 | 434 | 2026-11-20 |
-| [Page Agent](https://github.com/alibaba/page-agent) | Computer and browser control components | Commits within the last 90 days | 29,778 | 40 | 2026-11-18 |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Extensible harnesses and persistent runtime bases | Commits within the last 90 days | 289,049 | 14997 | 2026-11-28 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 31,187 | 494 | 2026-11-27 |
+| [OpenFuse](https://github.com/CopilotKit/openfuse) | Workspace and context assistants | Commits within the last 90 days | 6,615 | 147 | 2026-11-25 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | Workspace and context assistants | Commits within the last 90 days | 5,052 | 922 | 2026-11-25 |
+| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | Workspace and context assistants | Commits within the last 90 days | 2,178 | 92 | 2026-11-24 |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | Workspace and context assistants | Commits within the last 90 days | 20,029 | 432 | 2026-11-20 |
+| [Page Agent](https://github.com/alibaba/page-agent) | Computer and browser control components | Commits within the last 90 days | 29,779 | 40 | 2026-11-18 |
 | [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | Research implementations and evaluation code | Commits within the last 90 days | 83 | 1 | 2026-11-13 |
 | [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | Proactive plugins and scheduling extensions | Commits within the last 90 days | 18 | 87 | 2026-10-26 |
-| [Moltis](https://github.com/moltis-org/moltis) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 2,990 | 46 | 2026-10-23 |
+| [Moltis](https://github.com/moltis-org/moltis) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 2,991 | 40 | 2026-10-23 |
 | [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) | Research implementations and evaluation code | Commits within the last 90 days | 16 | 6 | 2026-10-22 |
-| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | Research implementations and evaluation code | Commits within the last 90 days | 78 | 1 | 2026-10-13 |
-| [IronClaw](https://github.com/nearai/ironclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 12,718 | 32 | 2026-09-10 |
+| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | Research implementations and evaluation code | Commits within the last 90 days | 79 | 1 | 2026-10-13 |
+| [IronClaw](https://github.com/nearai/ironclaw) | Resident personal assistants and lightweight runtimes | Commits within the last 90 days | 12,718 | 28 | 2026-09-10 |
 | [Mame](https://github.com/maikunari/mame) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 0 | 0 | 2026-08-21 |
-| [PicoClaw](https://github.com/sipeed/picoclaw) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 30,178 | 0 | 2026-08-19 |
-| [Khoj](https://github.com/khoj-ai/khoj) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 38,282 | 0 | 2026-08-02 |
+| [PicoClaw](https://github.com/sipeed/picoclaw) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 30,181 | 0 | 2026-08-19 |
+| [Khoj](https://github.com/khoj-ai/khoj) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 38,293 | 0 | 2026-08-02 |
 | [Pulse](https://github.com/Hypostas/pulse) | Proactive plugins and scheduling extensions | No commits for 91–365 days | 4 | 0 | 2026-07-06 |
 | [ProactiveBench (MLLM)](https://github.com/tdemin16/proactivebench) | Research implementations and evaluation code | No commits for 91–365 days | 32 | 0 | 2026-06-22 |
 | [rho](https://github.com/mikeyobrien/rho) | Resident personal assistants and lightweight runtimes | No commits for 91–365 days | 378 | 0 | 2026-05-26 |
 | [PARE](https://github.com/deepakn97/pare) | Research implementations and evaluation code | No commits for 91–365 days | 50 | 0 | 2026-05-20 |
 | [ProactiveAgent](https://github.com/thunlp/ProactiveAgent) | Research implementations and evaluation code | No commits for 91–365 days | 698 | 0 | 2026-05-12 |
-| [MineContext](https://github.com/volcengine/MineContext) | Workspace and context assistants | No commits for 91–365 days | 5,559 | 0 | 2026-05-07 |
+| [MineContext](https://github.com/volcengine/MineContext) | Workspace and context assistants | No commits for 91–365 days | 5,560 | 0 | 2026-05-07 |
 | [PASK](https://github.com/xzf-thu/Pask) | Research implementations and evaluation code | No commits for 91–365 days | 220 | 0 | 2026-04-17 |
 | [murmur](https://github.com/t0dorakis/murmur) | Proactive plugins and scheduling extensions | No commits for 91–365 days | 32 | 0 | 2026-02-10 |
 | [ContextAgent](https://github.com/openaiotlab/ContextAgent) | Research implementations and evaluation code | No commits for 91–365 days | 59 | 0 | 2025-12-07 |
-| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | Computer and browser control components | Archived / historical | 39,598 | 8 | 2026-10-09 |
+| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | Computer and browser control components | Archived / historical | 39,595 | 8 | 2026-10-09 |
 | [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | Proactive plugins and scheduling extensions | Archived / historical | 673 | 0 | 2026-08-17 |
 | [LettaBot](https://github.com/letta-ai/lettabot) | Historical and migration projects | Archived / historical | 327 | 0 | 2026-05-03 |
