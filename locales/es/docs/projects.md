@@ -12,7 +12,7 @@ Asistente personal siempre activo que conecta canales de mensajería, memoria y 
 - Categoría: Asistentes personales siempre activos y runtime ligeros; Mecanismo proactivo documentado.
 - Modo de activación: programación / heartbeat / eventos.
 - Límites: La ejecución en segundo plano depende de la gateway; los permisos de cada plataforma y herramienta deben configurarse por separado.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 11717 commits / 30 días, 47771 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 11851 commits / 30 días, 47619 commits / 90 días.
 - Licencia: [MIT](https://api.github.com/repos/openclaw/openclaw/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/openclaw/openclaw/blob/8cb658e39b6dbe1bbe03746bf2a468a898c15da2/README.md#L18) · [Fuente 2](https://docs.openclaw.ai/gateway/heartbeat) · [Fuente 3](https://docs.openclaw.ai/gateway/heartbeat).
 
@@ -25,7 +25,7 @@ Agente personal con memoria persistente, acumulación de habilidades y entrega p
 - Categoría: Asistentes personales siempre activos y runtime ligeros; Mecanismo proactivo documentado.
 - Modo de activación: programación / heartbeat de sesión.
 - Límites: Las funciones se documentan según la documentación oficial; no se han evaluado en ejecución real en este catálogo.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 20290 commits / 30 días, 50411 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 20809 commits / 30 días, 50894 commits / 90 días.
 - Licencia: [MIT](https://api.github.com/repos/NousResearch/hermes-agent/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/NousResearch/hermes-agent/blob/cad0aaaf0d77ffa4899ebf0d3db8bae7a6b5147f/README.md#L27).
 
@@ -38,7 +38,7 @@ Agente personal ligero en Python con archivos, memoria, MCP y objetivos a largo 
 - Categoría: Asistentes personales siempre activos y runtime ligeros; Mecanismo proactivo documentado.
 - Modo de activación: programación / disparadores locales.
 - Límites: Al reiniciar el servicio en segundo plano no se recuperan las tareas programadas perdidas; consulta la nota oficial de recuperación.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 418 commits / 30 días, 1309 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 417 commits / 30 días, 1316 commits / 90 días.
 - Licencia: [MIT](https://api.github.com/repos/HKUDS/nanobot/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/HKUDS/nanobot/blob/ce3aa50e70f6550d7be19f73f2cfa2ba6fb66880/README.md#L63).
 
@@ -51,7 +51,7 @@ Runtime de agentes en Rust con servicios en segundo plano, herramientas y flujos
 - Categoría: Asistentes personales siempre activos y runtime ligeros; Mecanismo proactivo documentado.
 - Modo de activación: cron / webhook / MQTT.
 - Límites: El alcance del control del ordenador depende de las herramientas y del entorno de ejecución configurados.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 456 commits / 30 días, 1160 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 454 commits / 30 días, 1158 commits / 90 días.
 - Licencia: [Apache-2.0](https://api.github.com/repos/zeroclaw-labs/zeroclaw/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/zeroclaw-labs/zeroclaw/blob/683d10139bc200ab8db768fcb4515f79404846ac/README.md#L83).
 
@@ -64,7 +64,7 @@ Aplicación de chat local-first con múltiples bots, donde cada bot puede usar m
 - Categoría: Asistentes personales siempre activos y runtime ligeros; Mecanismo proactivo documentado.
 - Modo de activación: schedules / webhooks / app events.
 - Límites: Los bots dependen de CLIs locales como Claude, Codex o Grok, o de proveedores de modelos compatibles; el escritorio en la nube, Composio y las funciones enterprise tienen límites propios de servicio o de licencia.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 7288 commits / 30 días, 14590 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 7144 commits / 30 días, 14648 commits / 90 días.
 - Licencia: [Apache-2.0 (excepto enterprise/)](https://github.com/milind-soni/OpenMausBot/blob/083fd7b51405e6d0c01e189b2f65ab0322509b5a/README.md#L519); Sin enterprise/ es la versión de código abierto Apache-2.0; enterprise/ tiene una licencia source-available aparte, requiere clave de licencia para producción y prohíbe redistribuir o alojar en servicios de terceros.
 - Verificación de funciones: 2026-11-06; [Fuente 1](https://github.com/milind-soni/OpenMausBot/blob/083fd7b51405e6d0c01e189b2f65ab0322509b5a/README.md#L73) · [Fuente 2](https://github.com/milind-soni/OpenMausBot/blob/083fd7b51405e6d0c01e189b2f65ab0322509b5a/README.md#L413) · [Fuente 3](https://github.com/milind-soni/OpenMausBot/blob/083fd7b51405e6d0c01e189b2f65ab0322509b5a/README.md#L519).
 
@@ -77,7 +77,7 @@ Asistente operado desde canales de mensajería que ejecuta agentes en contenedor
 - Categoría: Asistentes personales siempre activos y runtime ligeros; Mecanismo proactivo documentado.
 - Modo de activación: programación / script gates.
 - Límites: El entorno de ejecución es un contenedor; de ahí no puede concluirse ninguna capacidad general de operar el escritorio del anfitrión.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 142 commits / 30 días, 477 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 140 commits / 30 días, 473 commits / 90 días.
 - Licencia: [MIT](https://api.github.com/repos/nanocoai/nanoclaw/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/nanocoai/nanoclaw/blob/f7440e85f8b2a75b17fc9a08f0cc6aacf723a1e2/README.md#L65).
 
@@ -90,7 +90,7 @@ Bots persistentes y espacio de trabajo informático de equipo, autoalojable, con
 - Categoría: Asistentes personales siempre activos y runtime ligeros; Mecanismo proactivo documentado.
 - Modo de activación: routines.
 - Límites: Las capacidades del ordenador privado, del ordenador de equipo y del contenedor se distinguen según la configuración.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 2839 commits / 30 días, 5220 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 2867 commits / 30 días, 5281 commits / 90 días.
 - Licencia: [Apache-2.0](https://api.github.com/repos/elie222/rakazo/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/elie222/rakazo/blob/ed67158935a95b6153aad6c9cd874c6cc8d2413d/README.md#L24).
 
@@ -103,7 +103,7 @@ Agente personal entre móvil y ordenador que combina memoria, objetivos en segun
 - Categoría: Asistentes personales siempre activos y runtime ligeros; Mecanismo proactivo documentado.
 - Modo de activación: revisión de objetivos / routines.
 - Límites: Las capacidades del dispositivo y las condiciones de ejecución en segundo plano varían según la plataforma; el artículo y el software se listan por separado.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 447 commits / 30 días, 2946 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 423 commits / 30 días, 2948 commits / 90 días.
 - Licencia: [GPL-3.0](https://api.github.com/repos/nano-muse/nanoMuse/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/nano-muse/nanoMuse/blob/57f5c5abed2d66fa19ab8fc39fd52eb365e4f14d/README.md#L80).
 
@@ -116,7 +116,7 @@ Servicio de agente personal que integra memoria, voz, mensajería, navegador y p
 - Categoría: Asistentes personales siempre activos y runtime ligeros; Mecanismo proactivo documentado.
 - Modo de activación: cron.
 - Límites: Requiere configurar por tu cuenta los modelos y las integraciones necesarias.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 10 commits / 30 días, 39 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 21 commits / 30 días, 50 commits / 90 días.
 - Licencia: [MIT](https://api.github.com/repos/moltis-org/moltis/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/moltis-org/moltis/blob/8a12400dc10551dfb9a6b568414b91a343ef2d5d/README.md#L28).
 
@@ -129,7 +129,7 @@ Combina estado de tareas continuo y trabajo entre dispositivos, y despierta al a
 - Categoría: Asistentes personales siempre activos y runtime ligeros; Mecanismo proactivo documentado.
 - Modo de activación: routines / event loops.
 - Límites: El entorno de ejecución en la nube y la conexión a los dispositivos locales son componentes distintos.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 16 commits / 30 días, 24 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 17 commits / 30 días, 25 commits / 90 días.
 - Licencia: [AGPL-3.0](https://api.github.com/repos/AFK-surf/Comma/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/AFK-surf/Comma/blob/66ab3dc92475005aea9afd123df36a28e4ef86ab/README.md#L64).
 
@@ -207,7 +207,7 @@ Plataforma autoalojada de colegas de IA que aporta a los agentes AG-UI navegador
 - Categoría: Asistentes de espacio de trabajo y contexto; Mecanismo proactivo documentado.
 - Modo de activación: routines programadas / inicio manual.
 - Límites: OpenBot gestiona el entorno informático, las políticas, la auditoría y la planificación; la capacidad del agente la proporciona el endpoint AG-UI conectado, y las sesiones persistentes y la memoria dependen de CopilotKit Intelligence.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 1393 commits / 30 días, 1922 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 1323 commits / 30 días, 1953 commits / 90 días.
 - Licencia: [MIT](https://api.github.com/repos/CopilotKit/OpenBot/license); Identificada por GitHub licenseInfo; las condiciones de despliegue y licencia de CopilotKit Intelligence se cuentan aparte.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/CopilotKit/OpenBot/blob/5b94b6aa881fb7829abd4c931489415c28815122/README.md#L251) · [Fuente 2](https://github.com/CopilotKit/OpenBot/blob/5b94b6aa881fb7829abd4c931489415c28815122/README.md#L52).
 
@@ -220,7 +220,7 @@ Escritorio y espacio de trabajo autoalojado para administrar de forma centraliza
 - Categoría: Asistentes de espacio de trabajo y contexto; Mecanismo proactivo documentado.
 - Modo de activación: scheduled / webhook / manual routines.
 - Límites: El proyecto sigue en desarrollo temprano; el servicio autoalojado y las capacidades de ordenador y navegador son experimentales; la versión gestionada es un producto aparte; el usuario aporta modelos y cuentas, y algunas integraciones solo admiten Claude o Codex.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 379 commits / 30 días, 1011 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 378 commits / 30 días, 1011 commits / 90 días.
 - Licencia: [Apache-2.0](https://api.github.com/repos/Anil-matcha/suparagent/license); Identificada por GitHub licenseInfo; el servicio gestionado, los motores de terceros, Composio y los proveedores de modelos siguen sus propios términos.
 - Verificación de funciones: 2026-11-11; [Fuente 1](https://github.com/Anil-matcha/suparagent/blob/6fdd8ea6ccbe5d27edf5aff3a230a04ad3ee5ed9/README.md#L3) · [Fuente 2](https://github.com/Anil-matcha/suparagent/blob/6fdd8ea6ccbe5d27edf5aff3a230a04ad3ee5ed9/README.md#L71) · [Fuente 3](https://github.com/Anil-matcha/suparagent/blob/6fdd8ea6ccbe5d27edf5aff3a230a04ad3ee5ed9/README.md#L183).
 
@@ -233,7 +233,7 @@ Aísla archivos, memoria y habilidades por espacio de trabajo; descubre tareas e
 - Categoría: Asistentes de espacio de trabajo y contexto; Mecanismo proactivo documentado.
 - Modo de activación: descubrimiento always-on de tareas.
 - Límites: Los benchmarks del README son autoinformados por los autores; este repositorio no los incluye en clasificaciones de capacidad entre proyectos.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 97 commits / 30 días, 847 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 86 commits / 30 días, 826 commits / 90 días.
 - Licencia: [AGPL-3.0](https://api.github.com/repos/OpenBMB/PilotDeck/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/OpenBMB/PilotDeck/blob/2865f05b1722c7473ea8a9dda317a92fb8c92dd8/README.md#L97).
 
@@ -246,7 +246,7 @@ Agente que ejecuta herramientas, proyectos y tareas de supervisión periódica e
 - Categoría: Asistentes de espacio de trabajo y contexto; Mecanismo proactivo documentado.
 - Modo de activación: scheduled operations.
 - Límites: Su límite es el entorno de ejecución configurado; no controla todos los recursos del anfitrión de forma predeterminada.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 36 commits / 30 días, 351 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 36 commits / 30 días, 323 commits / 90 días.
 - Licencia: [MIT](https://github.com/agent0ai/agent-zero/blob/ba9b67df0f54ac78106ae85c552ef5d2458f7c9a/LICENSE); LICENSE de la raíz verificada manualmente.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/agent0ai/agent-zero/blob/ba9b67df0f54ac78106ae85c552ef5d2458f7c9a/README.md#L259).
 
@@ -298,7 +298,7 @@ Aplicación de escritorio y complementos que amplían DeepSeek Harness con memor
 - Categoría: Complementos proactivos y extensiones de planificación; Capacidad adyacente.
 - Modo de activación: bots persistentes / chats grupales; despertar autónomo pendiente de verificación.
 - Límites: La página principal no confirma un mecanismo propio de temporización; no se puede equiparar directamente una sesión prolongada con ejecución proactiva.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 5279 commits / 30 días, 7270 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 5194 commits / 30 días, 7270 commits / 90 días.
 - Licencia: [Apache-2.0](https://api.github.com/repos/Fei-Craft/DS-Bot/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/Fei-Craft/DS-Bot/blob/71d344bf193f3f18185f25de3d8e5c483046910a/README.md#L41).
 
@@ -311,7 +311,7 @@ Añade a DeepSeek Harness despertares proactivos que pueden seguir disparándose
 - Categoría: Complementos proactivos y extensiones de planificación; Mecanismo proactivo documentado.
 - Modo de activación: once / interval / cron a nivel del anfitrión.
 - Límites: Depende de la ejecución del anfitrión y de la compatibilidad de versiones; incluye configuración de no molestar y de presupuesto de notificaciones.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 0 commits / 30 días, 73 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 0 commits / 30 días, 65 commits / 90 días.
 - Licencia: [MIT](https://github.com/john-walks-slow/dsh-proactive/blob/cae01f36b8aa6af2979ef138e9f8b2b62e6af0f9/packages/dsh-proactive/LICENSE); LICENSE del subdirectorio del complemento verificada manualmente.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/john-walks-slow/dsh-proactive/blob/cae01f36b8aa6af2979ef138e9f8b2b62e6af0f9/README.md#L1).
 
@@ -363,7 +363,7 @@ Harness de agentes extensible con el que construir asistentes siempre activos me
 - Categoría: Harness extensibles y base de ejecución persistente; Capacidad adyacente.
 - Modo de activación: requiere planificación de nivel superior / extensiones.
 - Límites: La antigua ruta badlogic/pi-mono ya redirige; puede combinarse con rho o murmur.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 3571 commits / 30 días, 4883 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 3750 commits / 30 días, 5091 commits / 90 días.
 - Licencia: [MIT](https://api.github.com/repos/earendil-works/pi/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/earendil-works/pi/blob/fcebc099565d8f30c15b321ff6a1af5f34d89400/README.md#L15).
 
@@ -376,7 +376,7 @@ Base de ejecución de agentes con arquitectura de complementos, adecuada para co
 - Categoría: Harness extensibles y base de ejecución persistente; Capacidad adyacente.
 - Modo de activación: el mecanismo proactivo lo debe aportar un complemento del anfitrión.
 - Límites: developer preview; hay que verificar la compatibilidad de los complementos.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 3768 commits / 30 días, 14377 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 3743 commits / 30 días, 13938 commits / 90 días.
 - Licencia: [MIT](https://api.github.com/repos/deepseek-ai/deepseek-harness/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/README.md#L7).
 
@@ -389,7 +389,7 @@ Agente con memoria persistente que, mediante entornos remotos y channels, puede 
 - Categoría: Harness extensibles y base de ejecución persistente; Mecanismo proactivo documentado.
 - Modo de activación: remote environments / cron.
 - Límites: Destino oficial de migración de LettaBot; requiere combinar entornos remotos con configuración de planificación.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 436 commits / 30 días, 1151 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 466 commits / 30 días, 1167 commits / 90 días.
 - Licencia: [Apache-2.0](https://api.github.com/repos/letta-ai/letta-code/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/letta-ai/letta-code/blob/e6d6cc27ef1111da80e919dc1cef179613894b66/README.md#L29) · [Fuente 2](https://docs.letta.com/letta-code/scheduling) · [Fuente 3](https://docs.letta.com/letta-code/scheduling).
 
@@ -402,7 +402,7 @@ Aporta a los agentes comprensión de páginas web y ejecución en el navegador.
 - Categoría: Componentes de control de ordenador y navegador; Capacidad adyacente.
 - Modo de activación: tareas de navegador bajo demanda.
 - Límites: Actúa principalmente en el navegador; no demuestra planificación proactiva ni control de todo el escritorio.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 524 commits / 30 días, 879 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 397 commits / 30 días, 879 commits / 90 días.
 - Licencia: [MIT](https://api.github.com/repos/browser-use/browser-use/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/browser-use/browser-use/blob/b49a68e4060acb226da8f784194fef301c53a6d7/README.md#L1).
 
@@ -415,7 +415,7 @@ Servicio MCP que expone a los agentes capacidades de operar un Windows.
 - Categoría: Componentes de control de ordenador y navegador; Capacidad adyacente.
 - Modo de activación: invocado por el anfitrión.
 - Límites: El componente de control no es en sí un asistente personal siempre activo; necesita modelos, memoria y disparadores externos.
-- Estado de mantenimiento actual: Con commits en los últimos 90 días; 94 commits / 30 días, 203 commits / 90 días.
+- Estado de mantenimiento actual: Con commits en los últimos 90 días; 90 commits / 30 días, 203 commits / 90 días.
 - Licencia: [MIT](https://api.github.com/repos/CursorTouch/Windows-MCP/license); Identificada por GitHub licenseInfo; no se infiere la licencia de los datos adjuntos ni de los pesos de los modelos.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/CursorTouch/Windows-MCP/blob/9ab92bca2772dfb53ae3ed4feb98dac22c5b3dea/README.md#L25).
 
@@ -558,7 +558,7 @@ Investiga cómo usar información de percepción de mundo abierto para decidir e
 - Categoría: Implementaciones de investigación y código de evaluación; Recurso de investigación.
 - Modo de activación: percepción de contexto / predicción de servicio.
 - Límites: Los datos de investigación y los escenarios de herramientas no se pueden generalizar directamente a cualquier escritorio.
-- Estado de mantenimiento actual: Sin commits desde hace 91–365 días; 0 commits / 30 días, 0 commits / 90 días.
+- Estado de mantenimiento actual: Sin commits desde hace más de 365 días; 0 commits / 30 días, 0 commits / 90 días.
 - Licencia: [Pendiente de verificación](https://github.com/openaiotlab/ContextAgent/blob/f4674bf2a1385ce829c6a7f2ea9c53871dd1a8ce/README.md); No se encontró LICENSE; solo como recurso de investigación, sin inferir autorización.
 - Verificación de funciones: 2026-11-05; [Fuente 1](https://github.com/openaiotlab/ContextAgent/blob/f4674bf2a1385ce829c6a7f2ea9c53871dd1a8ce/README.md#L3).
 
