@@ -34,7 +34,7 @@ flowchart LR
 
 ## वर्तमान स्नैपशॉट
 
-संग्रह में **44 प्रोजेक्ट / रिसर्च कोडबेस और 17 शोध-पत्र**। मीट्रिक संग्रह: **2026-12-12T15:38:52+00:00 (UTC)**; फ़ंक्शन का मानवीय सत्यापन: 2026-11-11।
+संग्रह में **44 प्रोजेक्ट / रिसर्च कोडबेस और 17 शोध-पत्र**। मीट्रिक संग्रह: **2026-12-13T14:30:13+00:00 (UTC)**; फ़ंक्शन का मानवीय सत्यापन: 2026-11-11।
 
 केवल सार्वजनिक डॉक्यूमेंटेशन और GitHub मेटाडेटा पर आधारित; अब तक कोई एकीकृत रन-मूल्यांकन नहीं किया गया है। श्रेणियाँ और फ़ंक्शन मानवीय पुनःसमीक्षा माँगते हैं, मीट्रिक स्क्रिप्ट से अपडेट होते हैं।
 
@@ -45,16 +45,16 @@ flowchart LR
 
 | प्रोजेक्ट | प्रैएक्टिव तंत्र | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर |
 | --- | --- | --- | --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | शेड्यूल / heartbeat / इवेंट | 396,048 | 46,803 | 2026-12-12 | 100.0 |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | शेड्यूल / सेशन heartbeat | 270,926 | 52,215 | 2026-12-12 | 100.0 |
-| [nanobot](https://github.com/HKUDS/nanobot) | शेड्यूल / लोकल ट्रिगर | 50,712 | 1,353 | 2026-12-12 | 97.6 |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | cron / webhook / MQTT | 33,749 | 1,220 | 2026-12-12 | 96.0 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | schedules / webhooks / app events | 32,044 | 14,806 | 2026-12-12 | 96.0 |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | शेड्यूल / script gates | 31,262 | 447 | 2026-12-11 | 95.1 |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | शेड्यूल routines / मैन्युअल आरंभ | 15,377 | 2,335 | 2026-12-12 | 93.5 |
-| [Rakazo](https://github.com/elie222/rakazo) | routines | 11,719 | 5,535 | 2026-12-12 | 92.5 |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | scheduled / webhook / manual routines | 7,301 | 1,019 | 2026-12-11 | 90.6 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | always-on टास्क खोज | 5,067 | 933 | 2026-12-12 | 89.6 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | शेड्यूल / heartbeat / इवेंट | 396,101 | 47,532 | 2026-12-13 | 100.0 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | शेड्यूल / सेशन heartbeat | 271,432 | 52,019 | 2026-12-13 | 100.0 |
+| [nanobot](https://github.com/HKUDS/nanobot) | शेड्यूल / लोकल ट्रिगर | 50,735 | 1,407 | 2026-12-13 | 97.6 |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | cron / webhook / MQTT | 33,760 | 1,216 | 2026-12-13 | 96.1 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | schedules / webhooks / app events | 32,154 | 14,846 | 2026-12-13 | 96.0 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | शेड्यूल / script gates | 31,271 | 447 | 2026-12-11 | 94.9 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | शेड्यूल routines / मैन्युअल आरंभ | 15,682 | 2,383 | 2026-12-13 | 93.5 |
+| [Rakazo](https://github.com/elie222/rakazo) | routines | 11,779 | 5,648 | 2026-12-13 | 92.5 |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | scheduled / webhook / manual routines | 7,306 | 1,019 | 2026-12-11 | 90.3 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | always-on टास्क खोज | 5,068 | 907 | 2026-12-12 | 89.3 |
 
 
 ## श्रेणियाँ
@@ -67,21 +67,21 @@ flowchart LR
 
 | प्रोजेक्ट | तंत्र / स्थिति | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | शेड्यूल / heartbeat / इवेंट | 396,048 | 46,803 | 2026-12-12 | 100.0 | MIT |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | शेड्यूल / सेशन heartbeat | 270,926 | 52,215 | 2026-12-12 | 100.0 | MIT |
-| [nanobot](https://github.com/HKUDS/nanobot) | शेड्यूल / लोकल ट्रिगर | 50,712 | 1,353 | 2026-12-12 | 97.6 | MIT |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | cron / webhook / MQTT | 33,749 | 1,220 | 2026-12-12 | 96.0 | Apache-2.0 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | schedules / webhooks / app events | 32,044 | 14,806 | 2026-12-12 | 96.0 | Apache-2.0 (enterprise/ छोड़कर) |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | शेड्यूल / script gates | 31,262 | 447 | 2026-12-11 | 95.1 | MIT |
-| [Rakazo](https://github.com/elie222/rakazo) · ★बीज | routines | 11,719 | 5,535 | 2026-12-12 | 92.5 | Apache-2.0 |
-| [nanoMuse](https://github.com/nano-muse/nanoMuse) · ★बीज | लक्ष्य निरीक्षण / routines | 4,463 | 3,014 | 2026-12-12 | 89.1 | GPL-3.0 |
-| [Moltis](https://github.com/moltis-org/moltis) | cron | 3,002 | 46 | 2026-12-11 | 74.3 | MIT |
-| [Comma](https://github.com/AFK-surf/Comma) | routines / event loops | 838 | 30 | 2026-12-11 | 67.5 | AGPL-3.0 |
-| [PicoClaw](https://github.com/sipeed/picoclaw) | शेड्यूल | 30,213 | 0 | 2026-08-19 | 42.8 | MIT |
-| [Khoj](https://github.com/khoj-ai/khoj) | scheduled automations | 38,429 | 0 | 2026-08-02 | 42.4 | AGPL-3.0 |
-| [IronClaw](https://github.com/nearai/ironclaw) | शेड्यूल / इवेंट / heartbeat | 12,721 | 0 | 2026-09-10 | 41.8 | Apache-2.0 |
-| [rho](https://github.com/mikeyobrien/rho) | heartbeat | 379 | 0 | 2026-05-26 | 23.4 | MIT |
-| [Mame](https://github.com/maikunari/mame) · लाइसेंस सीमा/असत्यापित | cron / heartbeat | 0 | 0 | 2026-08-21 | 7.1 | README में MIT घोषित |
+| [OpenClaw](https://github.com/openclaw/openclaw) | शेड्यूल / heartbeat / इवेंट | 396,101 | 47,532 | 2026-12-13 | 100.0 | MIT |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | शेड्यूल / सेशन heartbeat | 271,432 | 52,019 | 2026-12-13 | 100.0 | MIT |
+| [nanobot](https://github.com/HKUDS/nanobot) | शेड्यूल / लोकल ट्रिगर | 50,735 | 1,407 | 2026-12-13 | 97.6 | MIT |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | cron / webhook / MQTT | 33,760 | 1,216 | 2026-12-13 | 96.1 | Apache-2.0 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | schedules / webhooks / app events | 32,154 | 14,846 | 2026-12-13 | 96.0 | Apache-2.0 (enterprise/ छोड़कर) |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | शेड्यूल / script gates | 31,271 | 447 | 2026-12-11 | 94.9 | MIT |
+| [Rakazo](https://github.com/elie222/rakazo) · ★बीज | routines | 11,779 | 5,648 | 2026-12-13 | 92.5 | Apache-2.0 |
+| [nanoMuse](https://github.com/nano-muse/nanoMuse) · ★बीज | लक्ष्य निरीक्षण / routines | 4,491 | 3,014 | 2026-12-12 | 88.9 | GPL-3.0 |
+| [Moltis](https://github.com/moltis-org/moltis) | cron | 3,003 | 42 | 2026-12-12 | 73.8 | MIT |
+| [Comma](https://github.com/AFK-surf/Comma) | routines / event loops | 838 | 31 | 2026-12-12 | 67.7 | AGPL-3.0 |
+| [PicoClaw](https://github.com/sipeed/picoclaw) | शेड्यूल | 30,217 | 0 | 2026-08-19 | 42.7 | MIT |
+| [Khoj](https://github.com/khoj-ai/khoj) | scheduled automations | 38,437 | 0 | 2026-08-02 | 42.4 | AGPL-3.0 |
+| [IronClaw](https://github.com/nearai/ironclaw) | शेड्यूल / इवेंट / heartbeat | 12,723 | 0 | 2026-09-10 | 41.6 | Apache-2.0 |
+| [rho](https://github.com/mikeyobrien/rho) | heartbeat | 379 | 0 | 2026-05-26 | 23.3 | MIT |
+| [Mame](https://github.com/maikunari/mame) · लाइसेंस सीमा/असत्यापित | cron / heartbeat | 0 | 0 | 2026-08-21 | 7.0 | README में MIT घोषित |
 
 
 ### वर्कस्पेस और कंटेक्स्ट असिस्टेंट
@@ -89,12 +89,12 @@ flowchart LR
 
 | प्रोजेक्ट | तंत्र / स्थिति | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | शेड्यूल routines / मैन्युअल आरंभ | 15,377 | 2,335 | 2026-12-12 | 93.5 | MIT |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | scheduled / webhook / manual routines | 7,301 | 1,019 | 2026-12-11 | 90.6 | Apache-2.0 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) · ★बीज | always-on टास्क खोज | 5,067 | 933 | 2026-12-12 | 89.6 | AGPL-3.0 |
-| [Agent Zero](https://github.com/agent0ai/agent-zero) | scheduled operations | 20,105 | 298 | 2026-11-20 | 86.1 | MIT |
-| [OpenFuse](https://github.com/CopilotKit/openfuse) | बैकग्राउंड टास्क worker; स्वतः ट्रिगर असत्यापित | 6,684 | 148 | 2026-12-09 | 83.0 | MIT |
-| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | routines / बैकग्राउंड सुझाव | 2,220 | 97 | 2026-12-09 | 76.9 | MIT |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | शेड्यूल routines / मैन्युअल आरंभ | 15,682 | 2,383 | 2026-12-13 | 93.5 | MIT |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | scheduled / webhook / manual routines | 7,306 | 1,019 | 2026-12-11 | 90.3 | Apache-2.0 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) · ★बीज | always-on टास्क खोज | 5,068 | 907 | 2026-12-12 | 89.3 | AGPL-3.0 |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | scheduled operations | 20,113 | 294 | 2026-11-20 | 85.8 | MIT |
+| [OpenFuse](https://github.com/CopilotKit/openfuse) | बैकग्राउंड टास्क worker; स्वतः ट्रिगर असत्यापित | 6,688 | 148 | 2026-12-09 | 82.8 | MIT |
+| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | routines / बैकग्राउंड सुझाव | 2,224 | 97 | 2026-12-09 | 76.6 | MIT |
 | [MineContext](https://github.com/volcengine/MineContext) | कंटेक्स्ट अवलोकन / प्रैएक्टिव पुश | 5,563 | 0 | 2026-05-07 | 32.1 | Apache-2.0 |
 
 
@@ -103,10 +103,10 @@ flowchart LR
 
 | प्रोजेक्ट | तंत्र / स्थिति | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [DS Bot](https://github.com/Fei-Craft/DS-Bot) · ★बीज | निरंतर Bot / ग्रुप चैट; स्वतः जागरण असत्यापित | 10,347 | 9,024 | 2026-12-12 | 92.0 | Apache-2.0 |
-| [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | होस्ट-स्तरीय once / interval / cron | 18 | 62 | 2026-10-26 | 48.3 | MIT |
+| [DS Bot](https://github.com/Fei-Craft/DS-Bot) · ★बीज | निरंतर Bot / ग्रुप चैट; स्वतः जागरण असत्यापित | 10,394 | 9,024 | 2026-12-12 | 91.8 | Apache-2.0 |
+| [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | होस्ट-स्तरीय once / interval / cron | 18 | 62 | 2026-10-26 | 48.1 | MIT |
 | [murmur](https://github.com/t0dorakis/murmur) | cron / interval | 32 | 0 | 2026-02-10 | 13.0 | MIT |
-| [Pulse](https://github.com/Hypostas/pulse) | सेंसिंग / आपातता-ट्रिगर | 5 | 0 | 2026-07-06 | 10.5 | MIT |
+| [Pulse](https://github.com/Hypostas/pulse) | सेंसिंग / आपातता-ट्रिगर | 5 | 0 | 2026-07-06 | 10.4 | MIT |
 | [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) · संग्रहित | होस्ट cron routines | 677 | 0 | 2026-08-17 | 29.4 | MIT |
 
 
@@ -115,9 +115,9 @@ flowchart LR
 
 | प्रोजेक्ट | तंत्र / स्थिति | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Pi](https://github.com/earendil-works/pi) | ऊपरी शेड्यूलर / एक्सटेंशन चाहिए | 126,886 | 6,017 | 2026-12-12 | 100.0 | MIT |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | प्रैएक्टिव तंत्र होस्ट प्लगइन से आना चाहिए | 293,876 | 14,084 | 2026-12-12 | 99.9 | MIT |
-| [Letta Code](https://github.com/letta-ai/letta-code) | remote environments / cron | 4,004 | 1,136 | 2026-12-12 | 88.7 | Apache-2.0 |
+| [Pi](https://github.com/earendil-works/pi) | ऊपरी शेड्यूलर / एक्सटेंशन चाहिए | 126,973 | 6,419 | 2026-12-13 | 100.0 | MIT |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | प्रैएक्टिव तंत्र होस्ट प्लगइन से आना चाहिए | 294,330 | 13,918 | 2026-12-12 | 99.7 | MIT |
+| [Letta Code](https://github.com/letta-ai/letta-code) | remote environments / cron | 4,008 | 1,126 | 2026-12-13 | 88.8 | Apache-2.0 |
 
 
 ### कंप्यूटर और ब्राउज़र कंट्रोल घटक
@@ -125,10 +125,10 @@ flowchart LR
 
 | प्रोजेक्ट | तंत्र / स्थिति | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Browser Use](https://github.com/browser-use/browser-use) | मांग पर ब्राउज़र कार्य | 123,299 | 876 | 2026-12-12 | 99.9 | MIT |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) · ★बीज | होस्ट द्वारा कॉल | 12,827 | 203 | 2026-12-10 | 87.2 | MIT |
-| [Page Agent](https://github.com/alibaba/page-agent) | वेबपेज या होस्ट द्वारा कॉल | 29,804 | 22 | 2026-11-18 | 72.6 | MIT |
-| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) · संग्रहित | मांग पर कंप्यूटर / ब्राउज़र कार्य | 39,602 | 8 | 2026-10-09 | 61.4 | Apache-2.0 |
+| [Browser Use](https://github.com/browser-use/browser-use) | मांग पर ब्राउज़र कार्य | 123,356 | 872 | 2026-12-12 | 99.6 | MIT |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) · ★बीज | होस्ट द्वारा कॉल | 12,861 | 212 | 2026-12-13 | 88.0 | MIT |
+| [Page Agent](https://github.com/alibaba/page-agent) | वेबपेज या होस्ट द्वारा कॉल | 29,809 | 22 | 2026-11-18 | 72.4 | MIT |
+| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) · संग्रहित | मांग पर कंप्यूटर / ब्राउज़र कार्य | 39,596 | 8 | 2026-10-09 | 61.2 | Apache-2.0 |
 
 
 ### रिसर्च इम्प्लीमेंटेशन और इवैल्यूएशन कोड
@@ -136,15 +136,15 @@ flowchart LR
 
 | प्रोजेक्ट | तंत्र / स्थिति | Stars | 90-दिन कमिट | नवीनतम कमिट UTC | मेंटेनेंस स्कोर | लाइसेंस |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OSWorld](https://github.com/xlang-ai/OSWorld) | असली कंप्यूटर-टास्क इवैल्यूएशन | 3,298 | 245 | 2026-12-11 | 83.8 | Apache-2.0 |
-| [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | इंटरैक्टिव पर्सनलाइज़्ड मोबाइल इवैल्यूएशन | 81 | 1 | 2026-11-13 | 37.4 | Apache-2.0 |
-| [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) · लाइसेंस सीमा/असत्यापित | स्मृति-संचालित हस्तक्षेप इवैल्यूएशन | 19 | 6 | 2026-10-22 | 35.5 | CC-BY-NC-4.0 |
-| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | प्रैएक्टिवनेस इवैल्यूएशन | 80 | 1 | 2026-10-13 | 32.0 | Apache-2.0 |
-| [ProactiveAgent](https://github.com/thunlp/ProactiveAgent) | इवेंट अवलोकन / टास्क पूर्वानुमान | 703 | 0 | 2026-05-12 | 25.1 | Apache-2.0 |
+| [OSWorld](https://github.com/xlang-ai/OSWorld) | असली कंप्यूटर-टास्क इवैल्यूएशन | 3,298 | 245 | 2026-12-11 | 83.5 | Apache-2.0 |
+| [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | इंटरैक्टिव पर्सनलाइज़्ड मोबाइल इवैल्यूएशन | 81 | 1 | 2026-11-13 | 37.2 | Apache-2.0 |
+| [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) · लाइसेंस सीमा/असत्यापित | स्मृति-संचालित हस्तक्षेप इवैल्यूएशन | 19 | 6 | 2026-10-22 | 35.3 | CC-BY-NC-4.0 |
+| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | प्रैएक्टिवनेस इवैल्यूएशन | 80 | 1 | 2026-10-13 | 31.8 | Apache-2.0 |
+| [ProactiveAgent](https://github.com/thunlp/ProactiveAgent) | इवेंट अवलोकन / टास्क पूर्वानुमान | 702 | 0 | 2026-05-12 | 25.1 | Apache-2.0 |
 | [PASK](https://github.com/xzf-thu/Pask) | संभावित आवश्यकता पहचान / चुप रहना | 221 | 0 | 2026-04-17 | 20.5 | Apache-2.0 |
 | [PARE](https://github.com/deepakn97/pare) | प्रैएक्टिव असिस्टेंट / उपयोगकर्ता सिमुलेशन इवैल्यूएशन | 50 | 0 | 2026-05-20 | 16.2 | MIT |
 | [ProactiveBench (MLLM)](https://github.com/tdemin16/proactivebench) | मल्टीमोडल प्रैएक्टिवनेस इवैल्यूएशन | 31 | 0 | 2026-06-22 | 15.7 | MIT |
-| [ContextAgent](https://github.com/openaiotlab/ContextAgent) · लाइसेंस सीमा/असत्यापित | सेंसिंग कंटेक्स्ट / सेवा पूर्वानुमान | 61 | 0 | 2025-12-07 | 14.8 | असत्यापित |
+| [ContextAgent](https://github.com/openaiotlab/ContextAgent) · लाइसेंस सीमा/असत्यापित | सेंसिंग कंटेक्स्ट / सेवा पूर्वानुमान | 61 | 0 | 2025-12-07 | 14.7 | असत्यापित |
 
 
 ### ऐतिहासिक और माइग्रेशन प्रोजेक्ट
