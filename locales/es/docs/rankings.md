@@ -2,47 +2,47 @@
 
 Ordenación por metadatos de todo el catálogo; componentes, investigación y asistentes solo muestran métricas de mantenimiento, lo que no significa que sean intercambiables entre sí. Todas las vistas se estratifican primero por estado de mantenimiento y luego se ordenan de forma descendente por la métrica de cada vista; los empates se resuelven de forma estable por estrellas y nombre del repositorio.
 
-Instantánea: 2026-12-13T14:30:13+00:00. La fórmula y el significado de los campos están en [methodology.md](methodology.md).
+Instantánea: 2026-12-14T15:46:09+00:00. La fórmula y el significado de los campos están en [methodology.md](methodology.md).
 
 
 ## Prioridad a las estrellas
 
 | Proyecto | Categoría | Capa de mantenimiento | Estrellas | Commits 90 d | Último commit UTC |
 | --- | --- | --- | --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 396,101 | 47532 | 2026-12-13 |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 294,330 | 13918 | 2026-12-12 |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 271,432 | 52019 | 2026-12-13 |
-| [Pi](https://github.com/earendil-works/pi) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 126,973 | 6419 | 2026-12-13 |
-| [Browser Use](https://github.com/browser-use/browser-use) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 123,356 | 872 | 2026-12-12 |
-| [nanobot](https://github.com/HKUDS/nanobot) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 50,735 | 1407 | 2026-12-13 |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 33,760 | 1216 | 2026-12-13 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 32,154 | 14846 | 2026-12-13 |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 31,271 | 447 | 2026-12-11 |
-| [Page Agent](https://github.com/alibaba/page-agent) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 29,809 | 22 | 2026-11-18 |
-| [Agent Zero](https://github.com/agent0ai/agent-zero) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 20,113 | 294 | 2026-11-20 |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 15,682 | 2383 | 2026-12-13 |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 12,861 | 212 | 2026-12-13 |
-| [Rakazo](https://github.com/elie222/rakazo) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 11,779 | 5648 | 2026-12-13 |
-| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | Complementos proactivos y extensiones de planificación | Con commits en los últimos 90 días | 10,394 | 9024 | 2026-12-12 |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 7,306 | 1019 | 2026-12-11 |
-| [OpenFuse](https://github.com/CopilotKit/openfuse) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 6,688 | 148 | 2026-12-09 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 5,068 | 907 | 2026-12-12 |
-| [nanoMuse](https://github.com/nano-muse/nanoMuse) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 4,491 | 3014 | 2026-12-12 |
-| [Letta Code](https://github.com/letta-ai/letta-code) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 4,008 | 1126 | 2026-12-13 |
-| [OSWorld](https://github.com/xlang-ai/OSWorld) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 3,298 | 245 | 2026-12-11 |
-| [Moltis](https://github.com/moltis-org/moltis) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 3,003 | 42 | 2026-12-12 |
-| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 2,224 | 97 | 2026-12-09 |
-| [Comma](https://github.com/AFK-surf/Comma) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 838 | 31 | 2026-12-12 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 396,157 | 47808 | 2026-12-14 |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 294,931 | 13831 | 2026-12-14 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 272,088 | 51543 | 2026-12-14 |
+| [Pi](https://github.com/earendil-works/pi) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 127,111 | 6921 | 2026-12-14 |
+| [Browser Use](https://github.com/browser-use/browser-use) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 123,454 | 872 | 2026-12-12 |
+| [nanobot](https://github.com/HKUDS/nanobot) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 50,757 | 1410 | 2026-12-14 |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 33,778 | 1173 | 2026-12-14 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 32,313 | 14790 | 2026-12-14 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 31,278 | 441 | 2026-12-14 |
+| [Page Agent](https://github.com/alibaba/page-agent) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 29,811 | 22 | 2026-11-18 |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 20,120 | 285 | 2026-11-20 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 15,758 | 2400 | 2026-12-14 |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 12,902 | 218 | 2026-12-14 |
+| [Rakazo](https://github.com/elie222/rakazo) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 11,856 | 5686 | 2026-12-14 |
+| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | Complementos proactivos y extensiones de planificación | Con commits en los últimos 90 días | 10,450 | 9024 | 2026-12-12 |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 7,318 | 1023 | 2026-12-14 |
+| [OpenFuse](https://github.com/CopilotKit/openfuse) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 6,692 | 147 | 2026-12-09 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 5,070 | 898 | 2026-12-14 |
+| [nanoMuse](https://github.com/nano-muse/nanoMuse) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 4,527 | 3014 | 2026-12-12 |
+| [Letta Code](https://github.com/letta-ai/letta-code) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 4,012 | 1115 | 2026-12-14 |
+| [OSWorld](https://github.com/xlang-ai/OSWorld) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 3,298 | 263 | 2026-12-14 |
+| [Moltis](https://github.com/moltis-org/moltis) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 3,008 | 59 | 2026-12-14 |
+| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 2,234 | 97 | 2026-12-09 |
+| [Comma](https://github.com/AFK-surf/Comma) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 840 | 32 | 2026-12-13 |
+| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 81 | 1 | 2026-10-13 |
 | [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 81 | 1 | 2026-11-13 |
-| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 80 | 1 | 2026-10-13 |
-| [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 19 | 6 | 2026-10-22 |
-| [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | Complementos proactivos y extensiones de planificación | Con commits en los últimos 90 días | 18 | 62 | 2026-10-26 |
-| [Khoj](https://github.com/khoj-ai/khoj) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 38,437 | 0 | 2026-08-02 |
-| [PicoClaw](https://github.com/sipeed/picoclaw) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 30,217 | 0 | 2026-08-19 |
-| [IronClaw](https://github.com/nearai/ironclaw) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 12,723 | 0 | 2026-09-10 |
+| [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 20 | 6 | 2026-10-22 |
+| [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | Complementos proactivos y extensiones de planificación | Con commits en los últimos 90 días | 18 | 59 | 2026-10-26 |
+| [Khoj](https://github.com/khoj-ai/khoj) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 38,444 | 0 | 2026-08-02 |
+| [PicoClaw](https://github.com/sipeed/picoclaw) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 30,218 | 0 | 2026-08-19 |
+| [IronClaw](https://github.com/nearai/ironclaw) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 12,726 | 0 | 2026-09-10 |
 | [MineContext](https://github.com/volcengine/MineContext) | Asistentes de espacio de trabajo y contexto | Sin commits desde hace 91–365 días | 5,563 | 0 | 2026-05-07 |
 | [ProactiveAgent](https://github.com/thunlp/ProactiveAgent) | Implementaciones de investigación y código de evaluación | Sin commits desde hace 91–365 días | 702 | 0 | 2026-05-12 |
-| [rho](https://github.com/mikeyobrien/rho) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 379 | 0 | 2026-05-26 |
+| [rho](https://github.com/mikeyobrien/rho) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 380 | 0 | 2026-05-26 |
 | [PASK](https://github.com/xzf-thu/Pask) | Implementaciones de investigación y código de evaluación | Sin commits desde hace 91–365 días | 221 | 0 | 2026-04-17 |
 | [PARE](https://github.com/deepakn97/pare) | Implementaciones de investigación y código de evaluación | Sin commits desde hace 91–365 días | 50 | 0 | 2026-05-20 |
 | [murmur](https://github.com/t0dorakis/murmur) | Complementos proactivos y extensiones de planificación | Sin commits desde hace 91–365 días | 32 | 0 | 2026-02-10 |
@@ -50,48 +50,48 @@ Instantánea: 2026-12-13T14:30:13+00:00. La fórmula y el significado de los cam
 | [Pulse](https://github.com/Hypostas/pulse) | Complementos proactivos y extensiones de planificación | Sin commits desde hace 91–365 días | 5 | 0 | 2026-07-06 |
 | [Mame](https://github.com/maikunari/mame) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 0 | 0 | 2026-08-21 |
 | [ContextAgent](https://github.com/openaiotlab/ContextAgent) | Implementaciones de investigación y código de evaluación | Sin commits desde hace más de 365 días | 61 | 0 | 2025-12-07 |
-| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | Componentes de control de ordenador y navegador | Archivado / histórico | 39,596 | 8 | 2026-10-09 |
-| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | Complementos proactivos y extensiones de planificación | Archivado / histórico | 677 | 0 | 2026-08-17 |
+| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | Componentes de control de ordenador y navegador | Archivado / histórico | 39,592 | 8 | 2026-10-09 |
+| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | Complementos proactivos y extensiones de planificación | Archivado / histórico | 678 | 0 | 2026-08-17 |
 | [LettaBot](https://github.com/letta-ai/lettabot) | Proyectos históricos y de migración | Archivado / histórico | 328 | 0 | 2026-05-03 |
 
 ## Prioridad a los commits de 90 días
 
 | Proyecto | Categoría | Capa de mantenimiento | Estrellas | Commits 90 d | Último commit UTC |
 | --- | --- | --- | --- | --- | --- |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 271,432 | 52019 | 2026-12-13 |
-| [OpenClaw](https://github.com/openclaw/openclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 396,101 | 47532 | 2026-12-13 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 32,154 | 14846 | 2026-12-13 |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 294,330 | 13918 | 2026-12-12 |
-| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | Complementos proactivos y extensiones de planificación | Con commits en los últimos 90 días | 10,394 | 9024 | 2026-12-12 |
-| [Pi](https://github.com/earendil-works/pi) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 126,973 | 6419 | 2026-12-13 |
-| [Rakazo](https://github.com/elie222/rakazo) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 11,779 | 5648 | 2026-12-13 |
-| [nanoMuse](https://github.com/nano-muse/nanoMuse) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 4,491 | 3014 | 2026-12-12 |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 15,682 | 2383 | 2026-12-13 |
-| [nanobot](https://github.com/HKUDS/nanobot) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 50,735 | 1407 | 2026-12-13 |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 33,760 | 1216 | 2026-12-13 |
-| [Letta Code](https://github.com/letta-ai/letta-code) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 4,008 | 1126 | 2026-12-13 |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 7,306 | 1019 | 2026-12-11 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 5,068 | 907 | 2026-12-12 |
-| [Browser Use](https://github.com/browser-use/browser-use) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 123,356 | 872 | 2026-12-12 |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 31,271 | 447 | 2026-12-11 |
-| [Agent Zero](https://github.com/agent0ai/agent-zero) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 20,113 | 294 | 2026-11-20 |
-| [OSWorld](https://github.com/xlang-ai/OSWorld) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 3,298 | 245 | 2026-12-11 |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 12,861 | 212 | 2026-12-13 |
-| [OpenFuse](https://github.com/CopilotKit/openfuse) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 6,688 | 148 | 2026-12-09 |
-| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 2,224 | 97 | 2026-12-09 |
-| [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | Complementos proactivos y extensiones de planificación | Con commits en los últimos 90 días | 18 | 62 | 2026-10-26 |
-| [Moltis](https://github.com/moltis-org/moltis) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 3,003 | 42 | 2026-12-12 |
-| [Comma](https://github.com/AFK-surf/Comma) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 838 | 31 | 2026-12-12 |
-| [Page Agent](https://github.com/alibaba/page-agent) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 29,809 | 22 | 2026-11-18 |
-| [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 19 | 6 | 2026-10-22 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 272,088 | 51543 | 2026-12-14 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 396,157 | 47808 | 2026-12-14 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 32,313 | 14790 | 2026-12-14 |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 294,931 | 13831 | 2026-12-14 |
+| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | Complementos proactivos y extensiones de planificación | Con commits en los últimos 90 días | 10,450 | 9024 | 2026-12-12 |
+| [Pi](https://github.com/earendil-works/pi) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 127,111 | 6921 | 2026-12-14 |
+| [Rakazo](https://github.com/elie222/rakazo) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 11,856 | 5686 | 2026-12-14 |
+| [nanoMuse](https://github.com/nano-muse/nanoMuse) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 4,527 | 3014 | 2026-12-12 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 15,758 | 2400 | 2026-12-14 |
+| [nanobot](https://github.com/HKUDS/nanobot) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 50,757 | 1410 | 2026-12-14 |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 33,778 | 1173 | 2026-12-14 |
+| [Letta Code](https://github.com/letta-ai/letta-code) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 4,012 | 1115 | 2026-12-14 |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 7,318 | 1023 | 2026-12-14 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 5,070 | 898 | 2026-12-14 |
+| [Browser Use](https://github.com/browser-use/browser-use) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 123,454 | 872 | 2026-12-12 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 31,278 | 441 | 2026-12-14 |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 20,120 | 285 | 2026-11-20 |
+| [OSWorld](https://github.com/xlang-ai/OSWorld) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 3,298 | 263 | 2026-12-14 |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 12,902 | 218 | 2026-12-14 |
+| [OpenFuse](https://github.com/CopilotKit/openfuse) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 6,692 | 147 | 2026-12-09 |
+| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 2,234 | 97 | 2026-12-09 |
+| [Moltis](https://github.com/moltis-org/moltis) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 3,008 | 59 | 2026-12-14 |
+| [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | Complementos proactivos y extensiones de planificación | Con commits en los últimos 90 días | 18 | 59 | 2026-10-26 |
+| [Comma](https://github.com/AFK-surf/Comma) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 840 | 32 | 2026-12-13 |
+| [Page Agent](https://github.com/alibaba/page-agent) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 29,811 | 22 | 2026-11-18 |
+| [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 20 | 6 | 2026-10-22 |
+| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 81 | 1 | 2026-10-13 |
 | [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 81 | 1 | 2026-11-13 |
-| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 80 | 1 | 2026-10-13 |
-| [Khoj](https://github.com/khoj-ai/khoj) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 38,437 | 0 | 2026-08-02 |
-| [PicoClaw](https://github.com/sipeed/picoclaw) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 30,217 | 0 | 2026-08-19 |
-| [IronClaw](https://github.com/nearai/ironclaw) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 12,723 | 0 | 2026-09-10 |
+| [Khoj](https://github.com/khoj-ai/khoj) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 38,444 | 0 | 2026-08-02 |
+| [PicoClaw](https://github.com/sipeed/picoclaw) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 30,218 | 0 | 2026-08-19 |
+| [IronClaw](https://github.com/nearai/ironclaw) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 12,726 | 0 | 2026-09-10 |
 | [MineContext](https://github.com/volcengine/MineContext) | Asistentes de espacio de trabajo y contexto | Sin commits desde hace 91–365 días | 5,563 | 0 | 2026-05-07 |
 | [ProactiveAgent](https://github.com/thunlp/ProactiveAgent) | Implementaciones de investigación y código de evaluación | Sin commits desde hace 91–365 días | 702 | 0 | 2026-05-12 |
-| [rho](https://github.com/mikeyobrien/rho) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 379 | 0 | 2026-05-26 |
+| [rho](https://github.com/mikeyobrien/rho) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 380 | 0 | 2026-05-26 |
 | [PASK](https://github.com/xzf-thu/Pask) | Implementaciones de investigación y código de evaluación | Sin commits desde hace 91–365 días | 221 | 0 | 2026-04-17 |
 | [PARE](https://github.com/deepakn97/pare) | Implementaciones de investigación y código de evaluación | Sin commits desde hace 91–365 días | 50 | 0 | 2026-05-20 |
 | [murmur](https://github.com/t0dorakis/murmur) | Complementos proactivos y extensiones de planificación | Sin commits desde hace 91–365 días | 32 | 0 | 2026-02-10 |
@@ -99,55 +99,55 @@ Instantánea: 2026-12-13T14:30:13+00:00. La fórmula y el significado de los cam
 | [Pulse](https://github.com/Hypostas/pulse) | Complementos proactivos y extensiones de planificación | Sin commits desde hace 91–365 días | 5 | 0 | 2026-07-06 |
 | [Mame](https://github.com/maikunari/mame) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 0 | 0 | 2026-08-21 |
 | [ContextAgent](https://github.com/openaiotlab/ContextAgent) | Implementaciones de investigación y código de evaluación | Sin commits desde hace más de 365 días | 61 | 0 | 2025-12-07 |
-| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | Componentes de control de ordenador y navegador | Archivado / histórico | 39,596 | 8 | 2026-10-09 |
-| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | Complementos proactivos y extensiones de planificación | Archivado / histórico | 677 | 0 | 2026-08-17 |
+| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | Componentes de control de ordenador y navegador | Archivado / histórico | 39,592 | 8 | 2026-10-09 |
+| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | Complementos proactivos y extensiones de planificación | Archivado / histórico | 678 | 0 | 2026-08-17 |
 | [LettaBot](https://github.com/letta-ai/lettabot) | Proyectos históricos y de migración | Archivado / histórico | 328 | 0 | 2026-05-03 |
 
 ## Prioridad al último commit de la rama por defecto
 
 | Proyecto | Categoría | Capa de mantenimiento | Estrellas | Commits 90 d | Último commit UTC |
 | --- | --- | --- | --- | --- | --- |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 271,432 | 52019 | 2026-12-13 |
-| [OpenClaw](https://github.com/openclaw/openclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 396,101 | 47532 | 2026-12-13 |
-| [Pi](https://github.com/earendil-works/pi) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 126,973 | 6419 | 2026-12-13 |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 15,682 | 2383 | 2026-12-13 |
-| [nanobot](https://github.com/HKUDS/nanobot) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 50,735 | 1407 | 2026-12-13 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 32,154 | 14846 | 2026-12-13 |
-| [Rakazo](https://github.com/elie222/rakazo) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 11,779 | 5648 | 2026-12-13 |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 12,861 | 212 | 2026-12-13 |
-| [Letta Code](https://github.com/letta-ai/letta-code) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 4,008 | 1126 | 2026-12-13 |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 33,760 | 1216 | 2026-12-13 |
-| [Moltis](https://github.com/moltis-org/moltis) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 3,003 | 42 | 2026-12-12 |
-| [Comma](https://github.com/AFK-surf/Comma) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 838 | 31 | 2026-12-12 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 5,068 | 907 | 2026-12-12 |
-| [nanoMuse](https://github.com/nano-muse/nanoMuse) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 4,491 | 3014 | 2026-12-12 |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 294,330 | 13918 | 2026-12-12 |
-| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | Complementos proactivos y extensiones de planificación | Con commits en los últimos 90 días | 10,394 | 9024 | 2026-12-12 |
-| [Browser Use](https://github.com/browser-use/browser-use) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 123,356 | 872 | 2026-12-12 |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 31,271 | 447 | 2026-12-11 |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 7,306 | 1019 | 2026-12-11 |
-| [OSWorld](https://github.com/xlang-ai/OSWorld) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 3,298 | 245 | 2026-12-11 |
-| [OpenFuse](https://github.com/CopilotKit/openfuse) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 6,688 | 148 | 2026-12-09 |
-| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 2,224 | 97 | 2026-12-09 |
-| [Agent Zero](https://github.com/agent0ai/agent-zero) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 20,113 | 294 | 2026-11-20 |
-| [Page Agent](https://github.com/alibaba/page-agent) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 29,809 | 22 | 2026-11-18 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 396,157 | 47808 | 2026-12-14 |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 7,318 | 1023 | 2026-12-14 |
+| [Pi](https://github.com/earendil-works/pi) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 127,111 | 6921 | 2026-12-14 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 32,313 | 14790 | 2026-12-14 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 15,758 | 2400 | 2026-12-14 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 31,278 | 441 | 2026-12-14 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 272,088 | 51543 | 2026-12-14 |
+| [Rakazo](https://github.com/elie222/rakazo) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 11,856 | 5686 | 2026-12-14 |
+| [OSWorld](https://github.com/xlang-ai/OSWorld) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 3,298 | 263 | 2026-12-14 |
+| [nanobot](https://github.com/HKUDS/nanobot) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 50,757 | 1410 | 2026-12-14 |
+| [Moltis](https://github.com/moltis-org/moltis) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 3,008 | 59 | 2026-12-14 |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 12,902 | 218 | 2026-12-14 |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 294,931 | 13831 | 2026-12-14 |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 33,778 | 1173 | 2026-12-14 |
+| [Letta Code](https://github.com/letta-ai/letta-code) | Harness extensibles y base de ejecución persistente | Con commits en los últimos 90 días | 4,012 | 1115 | 2026-12-14 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 5,070 | 898 | 2026-12-14 |
+| [Comma](https://github.com/AFK-surf/Comma) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 840 | 32 | 2026-12-13 |
+| [nanoMuse](https://github.com/nano-muse/nanoMuse) | Asistentes personales siempre activos y runtime ligeros | Con commits en los últimos 90 días | 4,527 | 3014 | 2026-12-12 |
+| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | Complementos proactivos y extensiones de planificación | Con commits en los últimos 90 días | 10,450 | 9024 | 2026-12-12 |
+| [Browser Use](https://github.com/browser-use/browser-use) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 123,454 | 872 | 2026-12-12 |
+| [OpenFuse](https://github.com/CopilotKit/openfuse) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 6,692 | 147 | 2026-12-09 |
+| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 2,234 | 97 | 2026-12-09 |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | Asistentes de espacio de trabajo y contexto | Con commits en los últimos 90 días | 20,120 | 285 | 2026-11-20 |
+| [Page Agent](https://github.com/alibaba/page-agent) | Componentes de control de ordenador y navegador | Con commits en los últimos 90 días | 29,811 | 22 | 2026-11-18 |
 | [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 81 | 1 | 2026-11-13 |
-| [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | Complementos proactivos y extensiones de planificación | Con commits en los últimos 90 días | 18 | 62 | 2026-10-26 |
-| [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 19 | 6 | 2026-10-22 |
-| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 80 | 1 | 2026-10-13 |
-| [IronClaw](https://github.com/nearai/ironclaw) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 12,723 | 0 | 2026-09-10 |
+| [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | Complementos proactivos y extensiones de planificación | Con commits en los últimos 90 días | 18 | 59 | 2026-10-26 |
+| [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 20 | 6 | 2026-10-22 |
+| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | Implementaciones de investigación y código de evaluación | Con commits en los últimos 90 días | 81 | 1 | 2026-10-13 |
+| [IronClaw](https://github.com/nearai/ironclaw) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 12,726 | 0 | 2026-09-10 |
 | [Mame](https://github.com/maikunari/mame) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 0 | 0 | 2026-08-21 |
-| [PicoClaw](https://github.com/sipeed/picoclaw) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 30,217 | 0 | 2026-08-19 |
-| [Khoj](https://github.com/khoj-ai/khoj) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 38,437 | 0 | 2026-08-02 |
+| [PicoClaw](https://github.com/sipeed/picoclaw) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 30,218 | 0 | 2026-08-19 |
+| [Khoj](https://github.com/khoj-ai/khoj) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 38,444 | 0 | 2026-08-02 |
 | [Pulse](https://github.com/Hypostas/pulse) | Complementos proactivos y extensiones de planificación | Sin commits desde hace 91–365 días | 5 | 0 | 2026-07-06 |
 | [ProactiveBench (MLLM)](https://github.com/tdemin16/proactivebench) | Implementaciones de investigación y código de evaluación | Sin commits desde hace 91–365 días | 31 | 0 | 2026-06-22 |
-| [rho](https://github.com/mikeyobrien/rho) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 379 | 0 | 2026-05-26 |
+| [rho](https://github.com/mikeyobrien/rho) | Asistentes personales siempre activos y runtime ligeros | Sin commits desde hace 91–365 días | 380 | 0 | 2026-05-26 |
 | [PARE](https://github.com/deepakn97/pare) | Implementaciones de investigación y código de evaluación | Sin commits desde hace 91–365 días | 50 | 0 | 2026-05-20 |
 | [ProactiveAgent](https://github.com/thunlp/ProactiveAgent) | Implementaciones de investigación y código de evaluación | Sin commits desde hace 91–365 días | 702 | 0 | 2026-05-12 |
 | [MineContext](https://github.com/volcengine/MineContext) | Asistentes de espacio de trabajo y contexto | Sin commits desde hace 91–365 días | 5,563 | 0 | 2026-05-07 |
 | [PASK](https://github.com/xzf-thu/Pask) | Implementaciones de investigación y código de evaluación | Sin commits desde hace 91–365 días | 221 | 0 | 2026-04-17 |
 | [murmur](https://github.com/t0dorakis/murmur) | Complementos proactivos y extensiones de planificación | Sin commits desde hace 91–365 días | 32 | 0 | 2026-02-10 |
 | [ContextAgent](https://github.com/openaiotlab/ContextAgent) | Implementaciones de investigación y código de evaluación | Sin commits desde hace más de 365 días | 61 | 0 | 2025-12-07 |
-| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | Componentes de control de ordenador y navegador | Archivado / histórico | 39,596 | 8 | 2026-10-09 |
-| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | Complementos proactivos y extensiones de planificación | Archivado / histórico | 677 | 0 | 2026-08-17 |
+| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | Componentes de control de ordenador y navegador | Archivado / histórico | 39,592 | 8 | 2026-10-09 |
+| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | Complementos proactivos y extensiones de planificación | Archivado / histórico | 678 | 0 | 2026-08-17 |
 | [LettaBot](https://github.com/letta-ai/lettabot) | Proyectos históricos y de migración | Archivado / histórico | 328 | 0 | 2026-05-03 |
