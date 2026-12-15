@@ -34,7 +34,7 @@ flowchart LR
 
 ## 当前快照
 
-收录 **44 个项目 / 研究代码库、17 篇论文**。指标采集：**2026-12-14T15:46:09+00:00（UTC）**；功能人工核验：2026-11-11。
+收录 **44 个项目 / 研究代码库、17 篇论文**。指标采集：**2026-12-15T20:23:09+00:00（UTC）**；功能人工核验：2026-11-11。
 
 仅依据公开文档和 GitHub 元数据，尚未开展统一运行测评。类别与功能需人工复核，指标由脚本更新。
 
@@ -45,16 +45,16 @@ flowchart LR
 
 | 项目 | 主动机制 | Stars | 90天提交 | 最近提交 UTC | 维护分 |
 | --- | --- | --- | --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | 定时 / heartbeat / 事件 | 396,157 | 47,808 | 2026-12-14 | 100.0 |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 定时 / 会话 heartbeat | 272,088 | 51,543 | 2026-12-14 | 100.0 |
-| [nanobot](https://github.com/HKUDS/nanobot) | 定时 / 本地触发器 | 50,757 | 1,410 | 2026-12-14 | 97.6 |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | cron / webhook / MQTT | 33,778 | 1,173 | 2026-12-14 | 96.1 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | schedules / webhooks / app events | 32,313 | 14,790 | 2026-12-14 | 96.1 |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | 定时 / script gates | 31,278 | 441 | 2026-12-14 | 95.2 |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | 定时 routines / 人工发起 | 15,758 | 2,400 | 2026-12-14 | 93.6 |
-| [Rakazo](https://github.com/elie222/rakazo) | routines | 11,856 | 5,686 | 2026-12-14 | 92.6 |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | scheduled / webhook / manual routines | 7,318 | 1,023 | 2026-12-14 | 90.9 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | always-on 任务发现 | 5,070 | 898 | 2026-12-14 | 89.5 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 定时 / heartbeat / 事件 | 396,252 | 47,885 | 2026-12-15 | 100.0 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 定时 / 会话 heartbeat | 272,915 | 52,197 | 2026-12-15 | 100.0 |
+| [nanobot](https://github.com/HKUDS/nanobot) | 定时 / 本地触发器 | 50,778 | 1,430 | 2026-12-15 | 97.6 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | schedules / webhooks / app events | 32,437 | 14,809 | 2026-12-15 | 96.1 |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | cron / webhook / MQTT | 33,787 | 1,166 | 2026-12-15 | 96.0 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | 定时 / script gates | 31,296 | 432 | 2026-12-15 | 95.1 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | 定时 routines / 人工发起 | 15,817 | 2,413 | 2026-12-15 | 93.6 |
+| [Rakazo](https://github.com/elie222/rakazo) | routines | 11,922 | 5,791 | 2026-12-15 | 92.6 |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | scheduled / webhook / manual routines | 7,329 | 1,023 | 2026-12-14 | 90.6 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | always-on 任务发现 | 5,028 | 898 | 2026-12-15 | 89.4 |
 
 
 ## 分类目录
@@ -67,21 +67,21 @@ flowchart LR
 
 | 项目 | 机制 / 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | 定时 / heartbeat / 事件 | 396,157 | 47,808 | 2026-12-14 | 100.0 | MIT |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 定时 / 会话 heartbeat | 272,088 | 51,543 | 2026-12-14 | 100.0 | MIT |
-| [nanobot](https://github.com/HKUDS/nanobot) | 定时 / 本地触发器 | 50,757 | 1,410 | 2026-12-14 | 97.6 | MIT |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | cron / webhook / MQTT | 33,778 | 1,173 | 2026-12-14 | 96.1 | Apache-2.0 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | schedules / webhooks / app events | 32,313 | 14,790 | 2026-12-14 | 96.1 | Apache-2.0（enterprise/ 除外） |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | 定时 / script gates | 31,278 | 441 | 2026-12-14 | 95.2 | MIT |
-| [Rakazo](https://github.com/elie222/rakazo) · ★种子 | routines | 11,856 | 5,686 | 2026-12-14 | 92.6 | Apache-2.0 |
-| [nanoMuse](https://github.com/nano-muse/nanoMuse) · ★种子 | 目标巡检 / routines | 4,527 | 3,014 | 2026-12-12 | 88.6 | GPL-3.0 |
-| [Moltis](https://github.com/moltis-org/moltis) | cron | 3,008 | 59 | 2026-12-14 | 75.8 | MIT |
-| [Comma](https://github.com/AFK-surf/Comma) | routines / event loops | 840 | 32 | 2026-12-13 | 67.8 | AGPL-3.0 |
-| [PicoClaw](https://github.com/sipeed/picoclaw) | 定时 | 30,218 | 0 | 2026-08-19 | 42.6 | MIT |
-| [Khoj](https://github.com/khoj-ai/khoj) | scheduled automations | 38,444 | 0 | 2026-08-02 | 42.3 | AGPL-3.0 |
-| [IronClaw](https://github.com/nearai/ironclaw) | 定时 / 事件 / heartbeat | 12,726 | 0 | 2026-09-10 | 41.5 | Apache-2.0 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 定时 / heartbeat / 事件 | 396,252 | 47,885 | 2026-12-15 | 100.0 | MIT |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 定时 / 会话 heartbeat | 272,915 | 52,197 | 2026-12-15 | 100.0 | MIT |
+| [nanobot](https://github.com/HKUDS/nanobot) | 定时 / 本地触发器 | 50,778 | 1,430 | 2026-12-15 | 97.6 | MIT |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | schedules / webhooks / app events | 32,437 | 14,809 | 2026-12-15 | 96.1 | Apache-2.0（enterprise/ 除外） |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | cron / webhook / MQTT | 33,787 | 1,166 | 2026-12-15 | 96.0 | Apache-2.0 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | 定时 / script gates | 31,296 | 432 | 2026-12-15 | 95.1 | MIT |
+| [Rakazo](https://github.com/elie222/rakazo) · ★种子 | routines | 11,922 | 5,791 | 2026-12-15 | 92.6 | Apache-2.0 |
+| [nanoMuse](https://github.com/nano-muse/nanoMuse) · ★种子 | 目标巡检 / routines | 4,558 | 3,014 | 2026-12-12 | 88.3 | GPL-3.0 |
+| [Moltis](https://github.com/moltis-org/moltis) | cron | 3,011 | 64 | 2026-12-14 | 76.0 | MIT |
+| [Comma](https://github.com/AFK-surf/Comma) | routines / event loops | 841 | 34 | 2026-12-15 | 68.4 | AGPL-3.0 |
+| [PicoClaw](https://github.com/sipeed/picoclaw) | 定时 | 30,219 | 0 | 2026-08-19 | 42.5 | MIT |
+| [Khoj](https://github.com/khoj-ai/khoj) | scheduled automations | 38,443 | 0 | 2026-08-02 | 42.2 | AGPL-3.0 |
+| [IronClaw](https://github.com/nearai/ironclaw) | 定时 / 事件 / heartbeat | 12,724 | 0 | 2026-09-10 | 41.4 | Apache-2.0 |
 | [rho](https://github.com/mikeyobrien/rho) | heartbeat | 380 | 0 | 2026-05-26 | 23.3 | MIT |
-| [Mame](https://github.com/maikunari/mame) · 许可限制/待核验 | cron / heartbeat | 0 | 0 | 2026-08-21 | 6.9 | README 声明 MIT |
+| [Mame](https://github.com/maikunari/mame) · 许可限制/待核验 | cron / heartbeat | 0 | 0 | 2026-08-21 | 6.8 | README 声明 MIT |
 
 
 ### 工作空间与上下文助手
@@ -89,12 +89,12 @@ flowchart LR
 
 | 项目 | 机制 / 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | 定时 routines / 人工发起 | 15,758 | 2,400 | 2026-12-14 | 93.6 | MIT |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | scheduled / webhook / manual routines | 7,318 | 1,023 | 2026-12-14 | 90.9 | Apache-2.0 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) · ★种子 | always-on 任务发现 | 5,070 | 898 | 2026-12-14 | 89.5 | AGPL-3.0 |
-| [Agent Zero](https://github.com/agent0ai/agent-zero) | scheduled operations | 20,120 | 285 | 2026-11-20 | 85.4 | MIT |
-| [OpenFuse](https://github.com/CopilotKit/openfuse) | 后台任务 worker；自主触发待核验 | 6,692 | 147 | 2026-12-09 | 82.5 | MIT |
-| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | routines / 后台建议 | 2,234 | 97 | 2026-12-09 | 76.3 | MIT |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | 定时 routines / 人工发起 | 15,817 | 2,413 | 2026-12-15 | 93.6 | MIT |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | scheduled / webhook / manual routines | 7,329 | 1,023 | 2026-12-14 | 90.6 | Apache-2.0 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) · ★种子 | always-on 任务发现 | 5,028 | 898 | 2026-12-15 | 89.4 | AGPL-3.0 |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | scheduled operations | 20,140 | 273 | 2026-11-20 | 84.9 | MIT |
+| [OpenFuse](https://github.com/CopilotKit/openfuse) | 后台任务 worker；自主触发待核验 | 6,699 | 127 | 2026-12-09 | 81.3 | MIT |
+| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | routines / 后台建议 | 2,243 | 97 | 2026-12-09 | 76.0 | MIT |
 | [MineContext](https://github.com/volcengine/MineContext) | 上下文观察 / 主动推送 | 5,563 | 0 | 2026-05-07 | 32.1 | Apache-2.0 |
 
 
@@ -103,11 +103,11 @@ flowchart LR
 
 | 项目 | 机制 / 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [DS Bot](https://github.com/Fei-Craft/DS-Bot) · ★种子 | 持久 Bot / 群聊；自主唤醒待核验 | 10,450 | 9,024 | 2026-12-12 | 91.5 | Apache-2.0 |
-| [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | host 级 once / interval / cron | 18 | 59 | 2026-10-26 | 47.7 | MIT |
+| [DS Bot](https://github.com/Fei-Craft/DS-Bot) · ★种子 | 持久 Bot / 群聊；自主唤醒待核验 | 10,512 | 9,070 | 2026-12-15 | 92.1 | Apache-2.0 |
+| [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | host 级 once / interval / cron | 18 | 55 | 2026-10-26 | 47.1 | MIT |
 | [murmur](https://github.com/t0dorakis/murmur) | cron / interval | 32 | 0 | 2026-02-10 | 13.0 | MIT |
-| [Pulse](https://github.com/Hypostas/pulse) | 传感 / 紧急度触发 | 5 | 0 | 2026-07-06 | 10.4 | MIT |
-| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) · 归档 | 宿主 cron routines | 678 | 0 | 2026-08-17 | 29.3 | MIT |
+| [Pulse](https://github.com/Hypostas/pulse) | 传感 / 紧急度触发 | 5 | 0 | 2026-07-06 | 10.3 | MIT |
+| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) · 归档 | 宿主 cron routines | 678 | 0 | 2026-08-17 | 29.2 | MIT |
 
 
 ### 可扩展 Harness 与持久运行基础
@@ -115,9 +115,9 @@ flowchart LR
 
 | 项目 | 机制 / 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Pi](https://github.com/earendil-works/pi) | 需上层调度 / 扩展 | 127,111 | 6,921 | 2026-12-14 | 100.0 | MIT |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 需宿主插件提供主动机制 | 294,931 | 13,831 | 2026-12-14 | 99.9 | MIT |
-| [Letta Code](https://github.com/letta-ai/letta-code) | remote environments / cron | 4,012 | 1,115 | 2026-12-14 | 88.7 | Apache-2.0 |
+| [Pi](https://github.com/earendil-works/pi) | 需上层调度 / 扩展 | 127,268 | 7,458 | 2026-12-15 | 100.0 | MIT |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 需宿主插件提供主动机制 | 295,553 | 13,636 | 2026-12-14 | 99.6 | MIT |
+| [Letta Code](https://github.com/letta-ai/letta-code) | remote environments / cron | 4,014 | 1,114 | 2026-12-15 | 88.8 | Apache-2.0 |
 
 
 ### 电脑与浏览器控制组件
@@ -125,10 +125,10 @@ flowchart LR
 
 | 项目 | 机制 / 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Browser Use](https://github.com/browser-use/browser-use) | 按需浏览器任务 | 123,454 | 872 | 2026-12-12 | 99.3 | MIT |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) · ★种子 | 由宿主调用 | 12,902 | 218 | 2026-12-14 | 88.2 | MIT |
-| [Page Agent](https://github.com/alibaba/page-agent) | 由网页或宿主调用 | 29,811 | 22 | 2026-11-18 | 72.1 | MIT |
-| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) · 归档 | 按需电脑 / 浏览器任务 | 39,592 | 8 | 2026-10-09 | 61.1 | Apache-2.0 |
+| [Browser Use](https://github.com/browser-use/browser-use) | 按需浏览器任务 | 123,597 | 869 | 2026-12-12 | 99.0 | MIT |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) · ★种子 | 由宿主调用 | 12,954 | 218 | 2026-12-14 | 87.8 | MIT |
+| [Page Agent](https://github.com/alibaba/page-agent) | 由网页或宿主调用 | 29,792 | 22 | 2026-11-18 | 71.9 | MIT |
+| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) · 归档 | 按需电脑 / 浏览器任务 | 39,599 | 8 | 2026-10-09 | 60.9 | Apache-2.0 |
 
 
 ### 研究实现与评测代码
@@ -136,10 +136,10 @@ flowchart LR
 
 | 项目 | 机制 / 定位 | Stars | 90天提交 | 最近提交 UTC | 维护分 | 许可 |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OSWorld](https://github.com/xlang-ai/OSWorld) | 真实电脑任务评测 | 3,298 | 263 | 2026-12-14 | 84.5 | Apache-2.0 |
-| [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | 交互式个性化移动评测 | 81 | 1 | 2026-11-13 | 37.0 | Apache-2.0 |
-| [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) · 许可限制/待核验 | 记忆驱动介入评测 | 20 | 6 | 2026-10-22 | 35.3 | CC-BY-NC-4.0 |
-| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | 主动性评测 | 81 | 1 | 2026-10-13 | 31.7 | Apache-2.0 |
+| [OSWorld](https://github.com/xlang-ai/OSWorld) | 真实电脑任务评测 | 3,307 | 297 | 2026-12-14 | 84.9 | Apache-2.0 |
+| [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | 交互式个性化移动评测 | 81 | 1 | 2026-11-13 | 36.7 | Apache-2.0 |
+| [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) · 许可限制/待核验 | 记忆驱动介入评测 | 20 | 6 | 2026-10-22 | 35.1 | CC-BY-NC-4.0 |
+| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | 主动性评测 | 81 | 1 | 2026-10-13 | 31.6 | Apache-2.0 |
 | [ProactiveAgent](https://github.com/thunlp/ProactiveAgent) | 事件观察 / 任务预判 | 702 | 0 | 2026-05-12 | 25.0 | Apache-2.0 |
 | [PASK](https://github.com/xzf-thu/Pask) | 潜在需求检测 / 保持静默 | 221 | 0 | 2026-04-17 | 20.5 | Apache-2.0 |
 | [PARE](https://github.com/deepakn97/pare) | 主动助手 / 用户模拟评测 | 50 | 0 | 2026-05-20 | 16.1 | MIT |
