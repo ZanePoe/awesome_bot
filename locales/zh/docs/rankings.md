@@ -2,44 +2,44 @@
 
 全目录元数据排序；组件、研究与助手仅展示维护指标，不表示可以相互替代。所有视图先按维护状态分层，再按该视图指标降序；同分以 star、仓库名稳定排序。
 
-快照：2026-12-19T06:22:14+00:00。公式与字段口径见 [methodology.md](methodology.md)。
+快照：2026-12-20T06:29:28+00:00。公式与字段口径见 [methodology.md](methodology.md)。
 
 
 ## Star 优先
 
 | 项目 | 类别 | 维护层 | Stars | 90天提交 | 最近提交 UTC |
 | --- | --- | --- | --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 396,427 | 48976 | 2026-12-19 |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 297,324 | 13072 | 2026-12-17 |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 常驻个人助手与轻量运行时 | 近90天有提交 | 274,344 | 51322 | 2026-12-19 |
-| [Pi](https://github.com/earendil-works/pi) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 127,706 | 8745 | 2026-12-19 |
-| [Browser Use](https://github.com/browser-use/browser-use) | 电脑与浏览器控制组件 | 近90天有提交 | 123,868 | 875 | 2026-12-16 |
-| [nanobot](https://github.com/HKUDS/nanobot) | 常驻个人助手与轻量运行时 | 近90天有提交 | 50,861 | 1447 | 2026-12-19 |
-| [Khoj](https://github.com/khoj-ai/khoj) | 常驻个人助手与轻量运行时 | 近90天有提交 | 38,488 | 19 | 2026-12-18 |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 33,820 | 1222 | 2026-12-19 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 常驻个人助手与轻量运行时 | 近90天有提交 | 32,797 | 14830 | 2026-12-19 |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 31,315 | 424 | 2026-12-18 |
-| [Page Agent](https://github.com/alibaba/page-agent) | 电脑与浏览器控制组件 | 近90天有提交 | 29,802 | 22 | 2026-11-18 |
-| [Agent Zero](https://github.com/agent0ai/agent-zero) | 工作空间与上下文助手 | 近90天有提交 | 20,182 | 257 | 2026-11-20 |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | 工作空间与上下文助手 | 近90天有提交 | 16,397 | 2520 | 2026-12-19 |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 电脑与浏览器控制组件 | 近90天有提交 | 13,071 | 218 | 2026-12-14 |
-| [Rakazo](https://github.com/elie222/rakazo) | 常驻个人助手与轻量运行时 | 近90天有提交 | 12,107 | 6466 | 2026-12-19 |
-| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | 主动插件与调度扩展 | 近90天有提交 | 10,743 | 9070 | 2026-12-15 |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | 工作空间与上下文助手 | 近90天有提交 | 7,363 | 1068 | 2026-12-19 |
-| [OpenFuse](https://github.com/CopilotKit/openfuse) | 工作空间与上下文助手 | 近90天有提交 | 6,718 | 127 | 2026-12-09 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | 工作空间与上下文助手 | 近90天有提交 | 5,008 | 939 | 2026-12-18 |
-| [nanoMuse](https://github.com/nano-muse/nanoMuse) | 常驻个人助手与轻量运行时 | 近90天有提交 | 4,666 | 3014 | 2026-12-12 |
-| [Letta Code](https://github.com/letta-ai/letta-code) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 4,032 | 1113 | 2026-12-19 |
-| [OSWorld](https://github.com/xlang-ai/OSWorld) | 研究实现与评测代码 | 近90天有提交 | 3,318 | 294 | 2026-12-14 |
-| [Moltis](https://github.com/moltis-org/moltis) | 常驻个人助手与轻量运行时 | 近90天有提交 | 3,019 | 73 | 2026-12-18 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 396,476 | 48840 | 2026-12-20 |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 297,694 | 12741 | 2026-12-17 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 常驻个人助手与轻量运行时 | 近90天有提交 | 274,653 | 51321 | 2026-12-20 |
+| [Pi](https://github.com/earendil-works/pi) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 127,810 | 8918 | 2026-12-20 |
+| [Browser Use](https://github.com/browser-use/browser-use) | 电脑与浏览器控制组件 | 近90天有提交 | 123,938 | 875 | 2026-12-16 |
+| [nanobot](https://github.com/HKUDS/nanobot) | 常驻个人助手与轻量运行时 | 近90天有提交 | 50,879 | 1454 | 2026-12-19 |
+| [Khoj](https://github.com/khoj-ai/khoj) | 常驻个人助手与轻量运行时 | 近90天有提交 | 38,499 | 86 | 2026-12-20 |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 33,831 | 1297 | 2026-12-20 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 常驻个人助手与轻量运行时 | 近90天有提交 | 32,897 | 14851 | 2026-12-20 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 31,322 | 425 | 2026-12-19 |
+| [Page Agent](https://github.com/alibaba/page-agent) | 电脑与浏览器控制组件 | 近90天有提交 | 29,805 | 22 | 2026-11-18 |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | 工作空间与上下文助手 | 近90天有提交 | 20,192 | 257 | 2026-11-20 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | 工作空间与上下文助手 | 近90天有提交 | 16,534 | 2520 | 2026-12-20 |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 电脑与浏览器控制组件 | 近90天有提交 | 13,091 | 218 | 2026-12-14 |
+| [Rakazo](https://github.com/elie222/rakazo) | 常驻个人助手与轻量运行时 | 近90天有提交 | 12,166 | 6633 | 2026-12-20 |
+| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | 主动插件与调度扩展 | 近90天有提交 | 10,788 | 9789 | 2026-12-19 |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | 工作空间与上下文助手 | 近90天有提交 | 7,378 | 1073 | 2026-12-20 |
+| [OpenFuse](https://github.com/CopilotKit/openfuse) | 工作空间与上下文助手 | 近90天有提交 | 6,719 | 127 | 2026-12-09 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | 工作空间与上下文助手 | 近90天有提交 | 5,009 | 938 | 2026-12-18 |
+| [nanoMuse](https://github.com/nano-muse/nanoMuse) | 常驻个人助手与轻量运行时 | 近90天有提交 | 4,732 | 3014 | 2026-12-12 |
+| [Letta Code](https://github.com/letta-ai/letta-code) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 4,037 | 1118 | 2026-12-20 |
+| [OSWorld](https://github.com/xlang-ai/OSWorld) | 研究实现与评测代码 | 近90天有提交 | 3,319 | 345 | 2026-12-19 |
+| [Moltis](https://github.com/moltis-org/moltis) | 常驻个人助手与轻量运行时 | 近90天有提交 | 3,025 | 94 | 2026-12-20 |
 | [OpenDuet](https://github.com/CopilotKit/OpenDuet) | 工作空间与上下文助手 | 近90天有提交 | 2,254 | 97 | 2026-12-09 |
-| [Comma](https://github.com/AFK-surf/Comma) | 常驻个人助手与轻量运行时 | 近90天有提交 | 844 | 37 | 2026-12-18 |
+| [Comma](https://github.com/AFK-surf/Comma) | 常驻个人助手与轻量运行时 | 近90天有提交 | 845 | 38 | 2026-12-19 |
 | [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | 研究实现与评测代码 | 近90天有提交 | 81 | 1 | 2026-10-13 |
 | [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | 研究实现与评测代码 | 近90天有提交 | 81 | 1 | 2026-11-13 |
 | [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) | 研究实现与评测代码 | 近90天有提交 | 20 | 6 | 2026-10-22 |
 | [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | 主动插件与调度扩展 | 近90天有提交 | 18 | 42 | 2026-10-26 |
-| [PicoClaw](https://github.com/sipeed/picoclaw) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 30,219 | 0 | 2026-08-19 |
-| [IronClaw](https://github.com/nearai/ironclaw) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 12,722 | 0 | 2026-09-10 |
+| [PicoClaw](https://github.com/sipeed/picoclaw) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 30,220 | 0 | 2026-08-19 |
+| [IronClaw](https://github.com/nearai/ironclaw) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 12,726 | 0 | 2026-09-10 |
 | [MineContext](https://github.com/volcengine/MineContext) | 工作空间与上下文助手 | 91–365天未提交 | 5,566 | 0 | 2026-05-07 |
 | [ProactiveAgent](https://github.com/thunlp/ProactiveAgent) | 研究实现与评测代码 | 91–365天未提交 | 705 | 0 | 2026-05-12 |
 | [rho](https://github.com/mikeyobrien/rho) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 380 | 0 | 2026-05-26 |
@@ -50,45 +50,45 @@
 | [Pulse](https://github.com/Hypostas/pulse) | 主动插件与调度扩展 | 91–365天未提交 | 5 | 0 | 2026-07-06 |
 | [Mame](https://github.com/maikunari/mame) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 0 | 0 | 2026-08-21 |
 | [ContextAgent](https://github.com/openaiotlab/ContextAgent) | 研究实现与评测代码 | 超过365天未提交 | 61 | 0 | 2025-12-07 |
-| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | 电脑与浏览器控制组件 | 归档 / 历史 | 39,602 | 8 | 2026-10-09 |
-| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | 主动插件与调度扩展 | 归档 / 历史 | 678 | 0 | 2026-08-17 |
+| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | 电脑与浏览器控制组件 | 归档 / 历史 | 39,604 | 8 | 2026-10-09 |
+| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | 主动插件与调度扩展 | 归档 / 历史 | 677 | 0 | 2026-08-17 |
 | [LettaBot](https://github.com/letta-ai/lettabot) | 历史与迁移项目 | 归档 / 历史 | 328 | 0 | 2026-05-03 |
 
 ## 90 天提交数优先
 
 | 项目 | 类别 | 维护层 | Stars | 90天提交 | 最近提交 UTC |
 | --- | --- | --- | --- | --- | --- |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 常驻个人助手与轻量运行时 | 近90天有提交 | 274,344 | 51322 | 2026-12-19 |
-| [OpenClaw](https://github.com/openclaw/openclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 396,427 | 48976 | 2026-12-19 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 常驻个人助手与轻量运行时 | 近90天有提交 | 32,797 | 14830 | 2026-12-19 |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 297,324 | 13072 | 2026-12-17 |
-| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | 主动插件与调度扩展 | 近90天有提交 | 10,743 | 9070 | 2026-12-15 |
-| [Pi](https://github.com/earendil-works/pi) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 127,706 | 8745 | 2026-12-19 |
-| [Rakazo](https://github.com/elie222/rakazo) | 常驻个人助手与轻量运行时 | 近90天有提交 | 12,107 | 6466 | 2026-12-19 |
-| [nanoMuse](https://github.com/nano-muse/nanoMuse) | 常驻个人助手与轻量运行时 | 近90天有提交 | 4,666 | 3014 | 2026-12-12 |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | 工作空间与上下文助手 | 近90天有提交 | 16,397 | 2520 | 2026-12-19 |
-| [nanobot](https://github.com/HKUDS/nanobot) | 常驻个人助手与轻量运行时 | 近90天有提交 | 50,861 | 1447 | 2026-12-19 |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 33,820 | 1222 | 2026-12-19 |
-| [Letta Code](https://github.com/letta-ai/letta-code) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 4,032 | 1113 | 2026-12-19 |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | 工作空间与上下文助手 | 近90天有提交 | 7,363 | 1068 | 2026-12-19 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | 工作空间与上下文助手 | 近90天有提交 | 5,008 | 939 | 2026-12-18 |
-| [Browser Use](https://github.com/browser-use/browser-use) | 电脑与浏览器控制组件 | 近90天有提交 | 123,868 | 875 | 2026-12-16 |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 31,315 | 424 | 2026-12-18 |
-| [OSWorld](https://github.com/xlang-ai/OSWorld) | 研究实现与评测代码 | 近90天有提交 | 3,318 | 294 | 2026-12-14 |
-| [Agent Zero](https://github.com/agent0ai/agent-zero) | 工作空间与上下文助手 | 近90天有提交 | 20,182 | 257 | 2026-11-20 |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 电脑与浏览器控制组件 | 近90天有提交 | 13,071 | 218 | 2026-12-14 |
-| [OpenFuse](https://github.com/CopilotKit/openfuse) | 工作空间与上下文助手 | 近90天有提交 | 6,718 | 127 | 2026-12-09 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 常驻个人助手与轻量运行时 | 近90天有提交 | 274,653 | 51321 | 2026-12-20 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 396,476 | 48840 | 2026-12-20 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 常驻个人助手与轻量运行时 | 近90天有提交 | 32,897 | 14851 | 2026-12-20 |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 297,694 | 12741 | 2026-12-17 |
+| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | 主动插件与调度扩展 | 近90天有提交 | 10,788 | 9789 | 2026-12-19 |
+| [Pi](https://github.com/earendil-works/pi) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 127,810 | 8918 | 2026-12-20 |
+| [Rakazo](https://github.com/elie222/rakazo) | 常驻个人助手与轻量运行时 | 近90天有提交 | 12,166 | 6633 | 2026-12-20 |
+| [nanoMuse](https://github.com/nano-muse/nanoMuse) | 常驻个人助手与轻量运行时 | 近90天有提交 | 4,732 | 3014 | 2026-12-12 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | 工作空间与上下文助手 | 近90天有提交 | 16,534 | 2520 | 2026-12-20 |
+| [nanobot](https://github.com/HKUDS/nanobot) | 常驻个人助手与轻量运行时 | 近90天有提交 | 50,879 | 1454 | 2026-12-19 |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 33,831 | 1297 | 2026-12-20 |
+| [Letta Code](https://github.com/letta-ai/letta-code) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 4,037 | 1118 | 2026-12-20 |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | 工作空间与上下文助手 | 近90天有提交 | 7,378 | 1073 | 2026-12-20 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | 工作空间与上下文助手 | 近90天有提交 | 5,009 | 938 | 2026-12-18 |
+| [Browser Use](https://github.com/browser-use/browser-use) | 电脑与浏览器控制组件 | 近90天有提交 | 123,938 | 875 | 2026-12-16 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 31,322 | 425 | 2026-12-19 |
+| [OSWorld](https://github.com/xlang-ai/OSWorld) | 研究实现与评测代码 | 近90天有提交 | 3,319 | 345 | 2026-12-19 |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | 工作空间与上下文助手 | 近90天有提交 | 20,192 | 257 | 2026-11-20 |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 电脑与浏览器控制组件 | 近90天有提交 | 13,091 | 218 | 2026-12-14 |
+| [OpenFuse](https://github.com/CopilotKit/openfuse) | 工作空间与上下文助手 | 近90天有提交 | 6,719 | 127 | 2026-12-09 |
 | [OpenDuet](https://github.com/CopilotKit/OpenDuet) | 工作空间与上下文助手 | 近90天有提交 | 2,254 | 97 | 2026-12-09 |
-| [Moltis](https://github.com/moltis-org/moltis) | 常驻个人助手与轻量运行时 | 近90天有提交 | 3,019 | 73 | 2026-12-18 |
+| [Moltis](https://github.com/moltis-org/moltis) | 常驻个人助手与轻量运行时 | 近90天有提交 | 3,025 | 94 | 2026-12-20 |
+| [Khoj](https://github.com/khoj-ai/khoj) | 常驻个人助手与轻量运行时 | 近90天有提交 | 38,499 | 86 | 2026-12-20 |
 | [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | 主动插件与调度扩展 | 近90天有提交 | 18 | 42 | 2026-10-26 |
-| [Comma](https://github.com/AFK-surf/Comma) | 常驻个人助手与轻量运行时 | 近90天有提交 | 844 | 37 | 2026-12-18 |
-| [Page Agent](https://github.com/alibaba/page-agent) | 电脑与浏览器控制组件 | 近90天有提交 | 29,802 | 22 | 2026-11-18 |
-| [Khoj](https://github.com/khoj-ai/khoj) | 常驻个人助手与轻量运行时 | 近90天有提交 | 38,488 | 19 | 2026-12-18 |
+| [Comma](https://github.com/AFK-surf/Comma) | 常驻个人助手与轻量运行时 | 近90天有提交 | 845 | 38 | 2026-12-19 |
+| [Page Agent](https://github.com/alibaba/page-agent) | 电脑与浏览器控制组件 | 近90天有提交 | 29,805 | 22 | 2026-11-18 |
 | [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) | 研究实现与评测代码 | 近90天有提交 | 20 | 6 | 2026-10-22 |
 | [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | 研究实现与评测代码 | 近90天有提交 | 81 | 1 | 2026-10-13 |
 | [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | 研究实现与评测代码 | 近90天有提交 | 81 | 1 | 2026-11-13 |
-| [PicoClaw](https://github.com/sipeed/picoclaw) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 30,219 | 0 | 2026-08-19 |
-| [IronClaw](https://github.com/nearai/ironclaw) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 12,722 | 0 | 2026-09-10 |
+| [PicoClaw](https://github.com/sipeed/picoclaw) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 30,220 | 0 | 2026-08-19 |
+| [IronClaw](https://github.com/nearai/ironclaw) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 12,726 | 0 | 2026-09-10 |
 | [MineContext](https://github.com/volcengine/MineContext) | 工作空间与上下文助手 | 91–365天未提交 | 5,566 | 0 | 2026-05-07 |
 | [ProactiveAgent](https://github.com/thunlp/ProactiveAgent) | 研究实现与评测代码 | 91–365天未提交 | 705 | 0 | 2026-05-12 |
 | [rho](https://github.com/mikeyobrien/rho) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 380 | 0 | 2026-05-26 |
@@ -99,46 +99,46 @@
 | [Pulse](https://github.com/Hypostas/pulse) | 主动插件与调度扩展 | 91–365天未提交 | 5 | 0 | 2026-07-06 |
 | [Mame](https://github.com/maikunari/mame) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 0 | 0 | 2026-08-21 |
 | [ContextAgent](https://github.com/openaiotlab/ContextAgent) | 研究实现与评测代码 | 超过365天未提交 | 61 | 0 | 2025-12-07 |
-| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | 电脑与浏览器控制组件 | 归档 / 历史 | 39,602 | 8 | 2026-10-09 |
-| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | 主动插件与调度扩展 | 归档 / 历史 | 678 | 0 | 2026-08-17 |
+| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | 电脑与浏览器控制组件 | 归档 / 历史 | 39,604 | 8 | 2026-10-09 |
+| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | 主动插件与调度扩展 | 归档 / 历史 | 677 | 0 | 2026-08-17 |
 | [LettaBot](https://github.com/letta-ai/lettabot) | 历史与迁移项目 | 归档 / 历史 | 328 | 0 | 2026-05-03 |
 
 ## 默认分支最近提交优先
 
 | 项目 | 类别 | 维护层 | Stars | 90天提交 | 最近提交 UTC |
 | --- | --- | --- | --- | --- | --- |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 常驻个人助手与轻量运行时 | 近90天有提交 | 32,797 | 14830 | 2026-12-19 |
-| [OpenClaw](https://github.com/openclaw/openclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 396,427 | 48976 | 2026-12-19 |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | 工作空间与上下文助手 | 近90天有提交 | 7,363 | 1068 | 2026-12-19 |
-| [Pi](https://github.com/earendil-works/pi) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 127,706 | 8745 | 2026-12-19 |
-| [Rakazo](https://github.com/elie222/rakazo) | 常驻个人助手与轻量运行时 | 近90天有提交 | 12,107 | 6466 | 2026-12-19 |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 常驻个人助手与轻量运行时 | 近90天有提交 | 274,344 | 51322 | 2026-12-19 |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 33,820 | 1222 | 2026-12-19 |
-| [nanobot](https://github.com/HKUDS/nanobot) | 常驻个人助手与轻量运行时 | 近90天有提交 | 50,861 | 1447 | 2026-12-19 |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | 工作空间与上下文助手 | 近90天有提交 | 16,397 | 2520 | 2026-12-19 |
-| [Letta Code](https://github.com/letta-ai/letta-code) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 4,032 | 1113 | 2026-12-19 |
-| [Comma](https://github.com/AFK-surf/Comma) | 常驻个人助手与轻量运行时 | 近90天有提交 | 844 | 37 | 2026-12-18 |
-| [Moltis](https://github.com/moltis-org/moltis) | 常驻个人助手与轻量运行时 | 近90天有提交 | 3,019 | 73 | 2026-12-18 |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 31,315 | 424 | 2026-12-18 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | 工作空间与上下文助手 | 近90天有提交 | 5,008 | 939 | 2026-12-18 |
-| [Khoj](https://github.com/khoj-ai/khoj) | 常驻个人助手与轻量运行时 | 近90天有提交 | 38,488 | 19 | 2026-12-18 |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 297,324 | 13072 | 2026-12-17 |
-| [Browser Use](https://github.com/browser-use/browser-use) | 电脑与浏览器控制组件 | 近90天有提交 | 123,868 | 875 | 2026-12-16 |
-| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | 主动插件与调度扩展 | 近90天有提交 | 10,743 | 9070 | 2026-12-15 |
-| [OSWorld](https://github.com/xlang-ai/OSWorld) | 研究实现与评测代码 | 近90天有提交 | 3,318 | 294 | 2026-12-14 |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 电脑与浏览器控制组件 | 近90天有提交 | 13,071 | 218 | 2026-12-14 |
-| [nanoMuse](https://github.com/nano-muse/nanoMuse) | 常驻个人助手与轻量运行时 | 近90天有提交 | 4,666 | 3014 | 2026-12-12 |
-| [OpenFuse](https://github.com/CopilotKit/openfuse) | 工作空间与上下文助手 | 近90天有提交 | 6,718 | 127 | 2026-12-09 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 396,476 | 48840 | 2026-12-20 |
+| [Pi](https://github.com/earendil-works/pi) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 127,810 | 8918 | 2026-12-20 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | 常驻个人助手与轻量运行时 | 近90天有提交 | 274,653 | 51321 | 2026-12-20 |
+| [Khoj](https://github.com/khoj-ai/khoj) | 常驻个人助手与轻量运行时 | 近90天有提交 | 38,499 | 86 | 2026-12-20 |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 33,831 | 1297 | 2026-12-20 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | 常驻个人助手与轻量运行时 | 近90天有提交 | 32,897 | 14851 | 2026-12-20 |
+| [Rakazo](https://github.com/elie222/rakazo) | 常驻个人助手与轻量运行时 | 近90天有提交 | 12,166 | 6633 | 2026-12-20 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | 工作空间与上下文助手 | 近90天有提交 | 16,534 | 2520 | 2026-12-20 |
+| [Letta Code](https://github.com/letta-ai/letta-code) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 4,037 | 1118 | 2026-12-20 |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | 工作空间与上下文助手 | 近90天有提交 | 7,378 | 1073 | 2026-12-20 |
+| [Moltis](https://github.com/moltis-org/moltis) | 常驻个人助手与轻量运行时 | 近90天有提交 | 3,025 | 94 | 2026-12-20 |
+| [OSWorld](https://github.com/xlang-ai/OSWorld) | 研究实现与评测代码 | 近90天有提交 | 3,319 | 345 | 2026-12-19 |
+| [Comma](https://github.com/AFK-surf/Comma) | 常驻个人助手与轻量运行时 | 近90天有提交 | 845 | 38 | 2026-12-19 |
+| [nanobot](https://github.com/HKUDS/nanobot) | 常驻个人助手与轻量运行时 | 近90天有提交 | 50,879 | 1454 | 2026-12-19 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | 常驻个人助手与轻量运行时 | 近90天有提交 | 31,322 | 425 | 2026-12-19 |
+| [DS Bot](https://github.com/Fei-Craft/DS-Bot) | 主动插件与调度扩展 | 近90天有提交 | 10,788 | 9789 | 2026-12-19 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | 工作空间与上下文助手 | 近90天有提交 | 5,009 | 938 | 2026-12-18 |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 可扩展 Harness 与持久运行基础 | 近90天有提交 | 297,694 | 12741 | 2026-12-17 |
+| [Browser Use](https://github.com/browser-use/browser-use) | 电脑与浏览器控制组件 | 近90天有提交 | 123,938 | 875 | 2026-12-16 |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) | 电脑与浏览器控制组件 | 近90天有提交 | 13,091 | 218 | 2026-12-14 |
+| [nanoMuse](https://github.com/nano-muse/nanoMuse) | 常驻个人助手与轻量运行时 | 近90天有提交 | 4,732 | 3014 | 2026-12-12 |
+| [OpenFuse](https://github.com/CopilotKit/openfuse) | 工作空间与上下文助手 | 近90天有提交 | 6,719 | 127 | 2026-12-09 |
 | [OpenDuet](https://github.com/CopilotKit/OpenDuet) | 工作空间与上下文助手 | 近90天有提交 | 2,254 | 97 | 2026-12-09 |
-| [Agent Zero](https://github.com/agent0ai/agent-zero) | 工作空间与上下文助手 | 近90天有提交 | 20,182 | 257 | 2026-11-20 |
-| [Page Agent](https://github.com/alibaba/page-agent) | 电脑与浏览器控制组件 | 近90天有提交 | 29,802 | 22 | 2026-11-18 |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | 工作空间与上下文助手 | 近90天有提交 | 20,192 | 257 | 2026-11-20 |
+| [Page Agent](https://github.com/alibaba/page-agent) | 电脑与浏览器控制组件 | 近90天有提交 | 29,805 | 22 | 2026-11-18 |
 | [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | 研究实现与评测代码 | 近90天有提交 | 81 | 1 | 2026-11-13 |
 | [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | 主动插件与调度扩展 | 近90天有提交 | 18 | 42 | 2026-10-26 |
 | [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) | 研究实现与评测代码 | 近90天有提交 | 20 | 6 | 2026-10-22 |
 | [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | 研究实现与评测代码 | 近90天有提交 | 81 | 1 | 2026-10-13 |
-| [IronClaw](https://github.com/nearai/ironclaw) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 12,722 | 0 | 2026-09-10 |
+| [IronClaw](https://github.com/nearai/ironclaw) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 12,726 | 0 | 2026-09-10 |
 | [Mame](https://github.com/maikunari/mame) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 0 | 0 | 2026-08-21 |
-| [PicoClaw](https://github.com/sipeed/picoclaw) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 30,219 | 0 | 2026-08-19 |
+| [PicoClaw](https://github.com/sipeed/picoclaw) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 30,220 | 0 | 2026-08-19 |
 | [Pulse](https://github.com/Hypostas/pulse) | 主动插件与调度扩展 | 91–365天未提交 | 5 | 0 | 2026-07-06 |
 | [ProactiveBench (MLLM)](https://github.com/tdemin16/proactivebench) | 研究实现与评测代码 | 91–365天未提交 | 31 | 0 | 2026-06-22 |
 | [rho](https://github.com/mikeyobrien/rho) | 常驻个人助手与轻量运行时 | 91–365天未提交 | 380 | 0 | 2026-05-26 |
@@ -148,6 +148,6 @@
 | [PASK](https://github.com/xzf-thu/Pask) | 研究实现与评测代码 | 91–365天未提交 | 221 | 0 | 2026-04-17 |
 | [murmur](https://github.com/t0dorakis/murmur) | 主动插件与调度扩展 | 91–365天未提交 | 32 | 0 | 2026-02-10 |
 | [ContextAgent](https://github.com/openaiotlab/ContextAgent) | 研究实现与评测代码 | 超过365天未提交 | 61 | 0 | 2025-12-07 |
-| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | 电脑与浏览器控制组件 | 归档 / 历史 | 39,602 | 8 | 2026-10-09 |
-| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | 主动插件与调度扩展 | 归档 / 历史 | 678 | 0 | 2026-08-17 |
+| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) | 电脑与浏览器控制组件 | 归档 / 历史 | 39,604 | 8 | 2026-10-09 |
+| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) | 主动插件与调度扩展 | 归档 / 历史 | 677 | 0 | 2026-08-17 |
 | [LettaBot](https://github.com/letta-ai/lettabot) | 历史与迁移项目 | 归档 / 历史 | 328 | 0 | 2026-05-03 |
