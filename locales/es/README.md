@@ -34,7 +34,7 @@ Esta es la definición de trabajo que adopta el catálogo, no una afirmación de
 
 ## Instantánea actual
 
-Catálogo con **44 proyectos o repositorios de investigación y 17 artículos**. Recolección de métricas: **2026-12-27T07:19:56+00:00 (UTC)**; verificación manual de funciones: 2026-11-11.
+Catálogo con **44 proyectos o repositorios de investigación y 17 artículos**. Recolección de métricas: **2026-12-28T08:15:52+00:00 (UTC)**; verificación manual de funciones: 2026-11-11.
 
 Solo se usan documentación pública y metadatos de GitHub; aún no se han realizado pruebas de ejecución uniformes. Las categorías y las funciones requieren revisión humana; las métricas las actualizan los scripts.
 
@@ -45,16 +45,16 @@ Aquí solo entran proyectos no archivados, con licencia abierta verificada y mec
 
 | Proyecto | Mecanismo proactivo | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento |
 | --- | --- | --- | --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | programación / heartbeat / eventos | 396,895 | 47,995 | 2026-12-27 | 100.0 |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | programación / heartbeat de sesión | 276,516 | 49,589 | 2026-12-27 | 100.0 |
-| [nanobot](https://github.com/HKUDS/nanobot) | programación / disparadores locales | 51,023 | 1,428 | 2026-12-26 | 97.5 |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | schedules / webhooks / app events | 33,387 | 15,601 | 2026-12-26 | 96.1 |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | cron / webhook / MQTT | 33,922 | 1,426 | 2026-12-26 | 96.0 |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | programación / script gates | 31,352 | 397 | 2026-12-26 | 94.6 |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | routines programadas / inicio manual | 16,887 | 2,724 | 2026-12-27 | 93.8 |
-| [Rakazo](https://github.com/elie222/rakazo) | routines | 12,664 | 7,547 | 2026-12-27 | 92.8 |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | scheduled / webhook / manual routines | 7,426 | 1,219 | 2026-12-27 | 91.0 |
-| [nanoMuse](https://github.com/nano-muse/nanoMuse) | revisión de objetivos / routines | 5,020 | 3,000 | 2026-12-26 | 89.4 |
+| [OpenClaw](https://github.com/openclaw/openclaw) | programación / heartbeat / eventos | 396,946 | 47,680 | 2026-12-28 | 100.0 |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | programación / heartbeat de sesión | 276,768 | 50,143 | 2026-12-28 | 100.0 |
+| [nanobot](https://github.com/HKUDS/nanobot) | programación / disparadores locales | 51,048 | 1,437 | 2026-12-28 | 97.7 |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | schedules / webhooks / app events | 33,448 | 15,711 | 2026-12-27 | 96.0 |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | cron / webhook / MQTT | 33,930 | 1,419 | 2026-12-27 | 96.0 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | programación / script gates | 31,359 | 381 | 2026-12-26 | 94.1 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | routines programadas / inicio manual | 16,922 | 2,721 | 2026-12-28 | 93.8 |
+| [Rakazo](https://github.com/elie222/rakazo) | routines | 12,741 | 7,617 | 2026-12-28 | 92.8 |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | scheduled / webhook / manual routines | 7,436 | 1,221 | 2026-12-27 | 90.8 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) | descubrimiento always-on de tareas | 5,023 | 942 | 2026-12-28 | 89.6 |
 
 
 ## Categorías
@@ -67,20 +67,20 @@ Aquí solo entran proyectos no archivados, con licencia abierta verificada y mec
 
 | Proyecto | Mecanismo / propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | programación / heartbeat / eventos | 396,895 | 47,995 | 2026-12-27 | 100.0 | MIT |
-| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | programación / heartbeat de sesión | 276,516 | 49,589 | 2026-12-27 | 100.0 | MIT |
-| [nanobot](https://github.com/HKUDS/nanobot) | programación / disparadores locales | 51,023 | 1,428 | 2026-12-26 | 97.5 | MIT |
-| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | schedules / webhooks / app events | 33,387 | 15,601 | 2026-12-26 | 96.1 | Apache-2.0 (excepto enterprise/) |
-| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | cron / webhook / MQTT | 33,922 | 1,426 | 2026-12-26 | 96.0 | Apache-2.0 |
-| [NanoClaw](https://github.com/nanocoai/nanoclaw) | programación / script gates | 31,352 | 397 | 2026-12-26 | 94.6 | MIT |
-| [Rakazo](https://github.com/elie222/rakazo) · ★Semilla | routines | 12,664 | 7,547 | 2026-12-27 | 92.8 | Apache-2.0 |
-| [nanoMuse](https://github.com/nano-muse/nanoMuse) · ★Semilla | revisión de objetivos / routines | 5,020 | 3,000 | 2026-12-26 | 89.4 | GPL-3.0 |
-| [Khoj](https://github.com/khoj-ai/khoj) | scheduled automations | 38,550 | 87 | 2026-12-20 | 85.0 | AGPL-3.0 |
-| [Moltis](https://github.com/moltis-org/moltis) | cron | 3,038 | 127 | 2026-12-25 | 79.8 | MIT |
-| [Comma](https://github.com/AFK-surf/Comma) | routines / event loops | 862 | 45 | 2026-12-26 | 69.9 | AGPL-3.0 |
-| [PicoClaw](https://github.com/sipeed/picoclaw) | programación | 30,230 | 0 | 2026-08-19 | 41.8 | MIT |
-| [IronClaw](https://github.com/nearai/ironclaw) | programación / eventos / heartbeat | 12,725 | 0 | 2026-09-10 | 40.4 | Apache-2.0 |
-| [rho](https://github.com/mikeyobrien/rho) | heartbeat | 380 | 0 | 2026-05-26 | 23.0 | MIT |
+| [OpenClaw](https://github.com/openclaw/openclaw) | programación / heartbeat / eventos | 396,946 | 47,680 | 2026-12-28 | 100.0 | MIT |
+| [Hermes Agent](https://github.com/NousResearch/hermes-agent) | programación / heartbeat de sesión | 276,768 | 50,143 | 2026-12-28 | 100.0 | MIT |
+| [nanobot](https://github.com/HKUDS/nanobot) | programación / disparadores locales | 51,048 | 1,437 | 2026-12-28 | 97.7 | MIT |
+| [OpenMausBot](https://github.com/milind-soni/OpenMausBot) | schedules / webhooks / app events | 33,448 | 15,711 | 2026-12-27 | 96.0 | Apache-2.0 (excepto enterprise/) |
+| [ZeroClaw](https://github.com/zeroclaw-labs/zeroclaw) | cron / webhook / MQTT | 33,930 | 1,419 | 2026-12-27 | 96.0 | Apache-2.0 |
+| [NanoClaw](https://github.com/nanocoai/nanoclaw) | programación / script gates | 31,359 | 381 | 2026-12-26 | 94.1 | MIT |
+| [Rakazo](https://github.com/elie222/rakazo) · ★Semilla | routines | 12,741 | 7,617 | 2026-12-28 | 92.8 | Apache-2.0 |
+| [nanoMuse](https://github.com/nano-muse/nanoMuse) · ★Semilla | revisión de objetivos / routines | 5,048 | 3,031 | 2026-12-28 | 89.6 | GPL-3.0 |
+| [Khoj](https://github.com/khoj-ai/khoj) | scheduled automations | 38,554 | 87 | 2026-12-20 | 84.8 | AGPL-3.0 |
+| [Moltis](https://github.com/moltis-org/moltis) | cron | 3,040 | 127 | 2026-12-25 | 79.5 | MIT |
+| [Comma](https://github.com/AFK-surf/Comma) | routines / event loops | 863 | 47 | 2026-12-27 | 70.1 | AGPL-3.0 |
+| [PicoClaw](https://github.com/sipeed/picoclaw) | programación | 30,232 | 0 | 2026-08-19 | 41.7 | MIT |
+| [IronClaw](https://github.com/nearai/ironclaw) | programación / eventos / heartbeat | 12,725 | 0 | 2026-09-10 | 40.3 | Apache-2.0 |
+| [rho](https://github.com/mikeyobrien/rho) | heartbeat | 380 | 0 | 2026-05-26 | 22.9 | MIT |
 | [Mame](https://github.com/maikunari/mame) · Licencia restringida/pendiente | cron / heartbeat | 0 | 0 | 2026-08-21 | 6.0 | MIT declarada en el README |
 
 
@@ -89,13 +89,13 @@ Aquí solo entran proyectos no archivados, con licencia abierta verificada y mec
 
 | Proyecto | Mecanismo / propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OpenBot](https://github.com/CopilotKit/OpenBot) | routines programadas / inicio manual | 16,887 | 2,724 | 2026-12-27 | 93.8 | MIT |
-| [Suparagent](https://github.com/Anil-matcha/suparagent) | scheduled / webhook / manual routines | 7,426 | 1,219 | 2026-12-27 | 91.0 | Apache-2.0 |
-| [PilotDeck](https://github.com/OpenBMB/PilotDeck) · ★Semilla | descubrimiento always-on de tareas | 5,022 | 936 | 2026-12-25 | 89.1 | AGPL-3.0 |
-| [Agent Zero](https://github.com/agent0ai/agent-zero) | scheduled operations | 20,241 | 213 | 2026-11-20 | 81.3 | MIT |
-| [OpenFuse](https://github.com/CopilotKit/openfuse) | workers de tareas en segundo plano; activación autónoma pendiente de verificación | 6,730 | 94 | 2026-12-09 | 76.9 | MIT |
-| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | routines / sugerencias en segundo plano | 2,266 | 97 | 2026-12-09 | 73.3 | MIT |
-| [MineContext](https://github.com/volcengine/MineContext) | observación de contexto / envío proactivo | 5,570 | 0 | 2026-05-07 | 31.8 | Apache-2.0 |
+| [OpenBot](https://github.com/CopilotKit/OpenBot) | routines programadas / inicio manual | 16,922 | 2,721 | 2026-12-28 | 93.8 | MIT |
+| [Suparagent](https://github.com/Anil-matcha/suparagent) | scheduled / webhook / manual routines | 7,436 | 1,221 | 2026-12-27 | 90.8 | Apache-2.0 |
+| [PilotDeck](https://github.com/OpenBMB/PilotDeck) · ★Semilla | descubrimiento always-on de tareas | 5,023 | 942 | 2026-12-28 | 89.6 | AGPL-3.0 |
+| [Agent Zero](https://github.com/agent0ai/agent-zero) | scheduled operations | 20,243 | 213 | 2026-11-20 | 81.1 | MIT |
+| [OpenFuse](https://github.com/CopilotKit/openfuse) | workers de tareas en segundo plano; activación autónoma pendiente de verificación | 6,732 | 94 | 2026-12-09 | 76.7 | MIT |
+| [OpenDuet](https://github.com/CopilotKit/OpenDuet) | routines / sugerencias en segundo plano | 2,269 | 97 | 2026-12-09 | 73.0 | MIT |
+| [MineContext](https://github.com/volcengine/MineContext) | observación de contexto / envío proactivo | 5,569 | 0 | 2026-05-07 | 31.8 | Apache-2.0 |
 
 
 ### Complementos proactivos y extensiones de planificación
@@ -103,11 +103,11 @@ Aquí solo entran proyectos no archivados, con licencia abierta verificada y mec
 
 | Proyecto | Mecanismo / propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [DS Bot](https://github.com/Fei-Craft/DS-Bot) · ★Semilla | bots persistentes / chats grupales; despertar autónomo pendiente de verificación | 11,066 | 9,860 | 2026-12-20 | 90.5 | Apache-2.0 |
-| [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | once / interval / cron a nivel del anfitrión | 18 | 23 | 2026-10-26 | 40.6 | MIT |
+| [DS Bot](https://github.com/Fei-Craft/DS-Bot) · ★Semilla | bots persistentes / chats grupales; despertar autónomo pendiente de verificación | 11,098 | 9,860 | 2026-12-20 | 90.3 | Apache-2.0 |
+| [dsh-proactive](https://github.com/john-walks-slow/dsh-proactive) | once / interval / cron a nivel del anfitrión | 18 | 22 | 2026-10-26 | 40.3 | MIT |
 | [murmur](https://github.com/t0dorakis/murmur) | cron / interval | 32 | 0 | 2026-02-10 | 12.9 | MIT |
-| [Pulse](https://github.com/Hypostas/pulse) | sensores / disparo por urgencia | 5 | 0 | 2026-07-06 | 9.9 | MIT |
-| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) · Archivado | routines cron del anfitrión | 676 | 0 | 2026-08-17 | 28.4 | MIT |
+| [Pulse](https://github.com/Hypostas/pulse) | sensores / disparo por urgencia | 5 | 0 | 2026-07-06 | 9.8 | MIT |
+| [Hermes Bot Mode](https://github.com/NousResearch/Hermes-Bot-Mode) · Archivado | routines cron del anfitrión | 677 | 0 | 2026-08-17 | 28.3 | MIT |
 
 
 ### Harness extensibles y base de ejecución persistente
@@ -115,9 +115,9 @@ Aquí solo entran proyectos no archivados, con licencia abierta verificada y mec
 
 | Proyecto | Mecanismo / propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Pi](https://github.com/earendil-works/pi) | requiere planificación de nivel superior / extensiones | 129,878 | 9,694 | 2026-12-26 | 99.9 | MIT |
-| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | el mecanismo proactivo lo debe aportar un complemento del anfitrión | 300,874 | 12,240 | 2026-12-26 | 99.8 | MIT |
-| [Letta Code](https://github.com/letta-ai/letta-code) | remote environments / cron | 4,082 | 1,074 | 2026-12-27 | 88.9 | Apache-2.0 |
+| [Pi](https://github.com/earendil-works/pi) | requiere planificación de nivel superior / extensiones | 130,101 | 9,678 | 2026-12-28 | 99.9 | MIT |
+| [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | el mecanismo proactivo lo debe aportar un complemento del anfitrión | 301,418 | 11,955 | 2026-12-26 | 99.5 | MIT |
+| [Letta Code](https://github.com/letta-ai/letta-code) | remote environments / cron | 4,091 | 1,079 | 2026-12-28 | 88.9 | Apache-2.0 |
 
 
 ### Componentes de control de ordenador y navegador
@@ -125,10 +125,10 @@ Aquí solo entran proyectos no archivados, con licencia abierta verificada y mec
 
 | Proyecto | Mecanismo / propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [Browser Use](https://github.com/browser-use/browser-use) | tareas de navegador bajo demanda | 124,454 | 939 | 2026-12-26 | 99.8 | MIT |
-| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) · ★Semilla | invocado por el anfitrión | 13,260 | 343 | 2026-12-25 | 90.5 | MIT |
-| [Page Agent](https://github.com/alibaba/page-agent) | invocado por la página o el anfitrión | 29,818 | 22 | 2026-11-18 | 69.7 | MIT |
-| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) · Archivado | tareas de ordenador / navegador bajo demanda | 39,598 | 3 | 2026-10-09 | 55.0 | Apache-2.0 |
+| [Browser Use](https://github.com/browser-use/browser-use) | tareas de navegador bajo demanda | 124,539 | 935 | 2026-12-26 | 99.5 | MIT |
+| [Windows-MCP](https://github.com/CursorTouch/Windows-MCP) · ★Semilla | invocado por el anfitrión | 13,287 | 344 | 2026-12-27 | 90.7 | MIT |
+| [Page Agent](https://github.com/alibaba/page-agent) | invocado por la página o el anfitrión | 29,822 | 22 | 2026-11-18 | 69.5 | MIT |
+| [UI-TARS Desktop / Agent TARS](https://github.com/bytedance/UI-TARS-desktop) · Archivado | tareas de ordenador / navegador bajo demanda | 39,596 | 3 | 2026-10-09 | 54.8 | Apache-2.0 |
 
 
 ### Implementaciones de investigación y código de evaluación
@@ -136,12 +136,12 @@ Aquí solo entran proyectos no archivados, con licencia abierta verificada y mec
 
 | Proyecto | Mecanismo / propósito | Estrellas | Commits 90 d | Último commit UTC | Puntuación de mantenimiento | Licencia |
 | --- | --- | --- | --- | --- | --- | --- |
-| [OSWorld](https://github.com/xlang-ai/OSWorld) | evaluación con tareas reales de ordenador | 3,340 | 504 | 2026-12-22 | 87.0 | Apache-2.0 |
-| [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | evaluación móvil interactiva y personalizada | 83 | 1 | 2026-11-13 | 34.7 | Apache-2.0 |
-| [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) · Licencia restringida/pendiente | evaluación de intervención guiada por memoria | 21 | 6 | 2026-10-22 | 33.7 | CC-BY-NC-4.0 |
-| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | evaluación de proactividad | 82 | 1 | 2026-10-13 | 30.1 | Apache-2.0 |
-| [ProactiveAgent](https://github.com/thunlp/ProactiveAgent) | observación de eventos / anticipación de tareas | 706 | 0 | 2026-05-12 | 24.8 | Apache-2.0 |
-| [PASK](https://github.com/xzf-thu/Pask) | detección de necesidades latentes / mantenerse en silencio | 221 | 0 | 2026-04-17 | 20.3 | Apache-2.0 |
+| [OSWorld](https://github.com/xlang-ai/OSWorld) | evaluación con tareas reales de ordenador | 3,343 | 543 | 2026-12-27 | 88.0 | Apache-2.0 |
+| [KnowU-Bench](https://github.com/ZJU-REAL/KnowU-Bench) | evaluación móvil interactiva y personalizada | 83 | 1 | 2026-11-13 | 34.5 | Apache-2.0 |
+| [MemoProAgent](https://github.com/facebookresearch/Memo-Pro-Agent) · Licencia restringida/pendiente | evaluación de intervención guiada por memoria | 21 | 6 | 2026-10-22 | 33.5 | CC-BY-NC-4.0 |
+| [π-Bench](https://github.com/Simplified-Reasoning/Pi-Bench) | evaluación de proactividad | 82 | 1 | 2026-10-13 | 30.0 | Apache-2.0 |
+| [ProactiveAgent](https://github.com/thunlp/ProactiveAgent) | observación de eventos / anticipación de tareas | 706 | 0 | 2026-05-12 | 24.7 | Apache-2.0 |
+| [PASK](https://github.com/xzf-thu/Pask) | detección de necesidades latentes / mantenerse en silencio | 221 | 0 | 2026-04-17 | 20.2 | Apache-2.0 |
 | [PARE](https://github.com/deepakn97/pare) | evaluación de asistente proactivo / usuario simulado | 51 | 0 | 2026-05-20 | 15.9 | MIT |
 | [ProactiveBench (MLLM)](https://github.com/tdemin16/proactivebench) | evaluación de proactividad multimodal | 31 | 0 | 2026-06-22 | 15.1 | MIT |
 | [ContextAgent](https://github.com/openaiotlab/ContextAgent) · Licencia restringida/pendiente | percepción de contexto / predicción de servicio | 62 | 0 | 2025-12-07 | 14.7 | Pendiente de verificación |
