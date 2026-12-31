@@ -12,7 +12,7 @@ Resident personal assistant that connects messaging channels, memory and tools.
 - Category: Resident personal assistants and lightweight runtimes; proactive mechanism documented.
 - Trigger: scheduled / heartbeat / events.
 - Boundary: Background execution depends on the gateway; permissions for each platform and tool must be configured separately.
-- Current maintenance status: Commits within the last 90 days; 16120 commits / 30 days, 47564 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 16081 commits / 30 days, 47432 commits / 90 days.
 - License: [MIT](https://api.github.com/repos/openclaw/openclaw/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/openclaw/openclaw/blob/8cb658e39b6dbe1bbe03746bf2a468a898c15da2/README.md#L18) · [Source 2](https://docs.openclaw.ai/gateway/heartbeat) · [Source 3](https://docs.openclaw.ai/gateway/heartbeat).
 
@@ -25,7 +25,7 @@ Personal agent with persistent memory, skill accumulation and scheduled delivery
 - Category: Resident personal assistants and lightweight runtimes; proactive mechanism documented.
 - Trigger: scheduled / session heartbeat.
 - Boundary: Features are documented by the official docs; no hands-on testing was done for this list.
-- Current maintenance status: Commits within the last 90 days; 21483 commits / 30 days, 52339 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 21983 commits / 30 days, 53606 commits / 90 days.
 - License: [MIT](https://api.github.com/repos/NousResearch/hermes-agent/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/NousResearch/hermes-agent/blob/cad0aaaf0d77ffa4899ebf0d3db8bae7a6b5147f/README.md#L27).
 
@@ -38,7 +38,7 @@ Lightweight Python personal agent supporting files, memory, MCP and long-term go
 - Category: Resident personal assistants and lightweight runtimes; proactive mechanism documented.
 - Trigger: scheduled / local triggers.
 - Boundary: After a restart the background service does not replay missed scheduled tasks; see the official recovery notes.
-- Current maintenance status: Commits within the last 90 days; 649 commits / 30 days, 1463 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 629 commits / 30 days, 1450 commits / 90 days.
 - License: [MIT](https://api.github.com/repos/HKUDS/nanobot/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/HKUDS/nanobot/blob/ce3aa50e70f6550d7be19f73f2cfa2ba6fb66880/README.md#L63).
 
@@ -51,7 +51,7 @@ Rust agent runtime supporting background services, tools and event-triggered flo
 - Category: Resident personal assistants and lightweight runtimes; proactive mechanism documented.
 - Trigger: cron / webhook / MQTT.
 - Boundary: The scope of computer control depends on the configured tools and execution environment.
-- Current maintenance status: Commits within the last 90 days; 856 commits / 30 days, 1419 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 819 commits / 30 days, 1444 commits / 90 days.
 - License: [Apache-2.0](https://api.github.com/repos/zeroclaw-labs/zeroclaw/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/zeroclaw-labs/zeroclaw/blob/683d10139bc200ab8db768fcb4515f79404846ac/README.md#L83).
 
@@ -64,7 +64,7 @@ Local-first multi-bot chat app where each bot can use its own model, thread memo
 - Category: Resident personal assistants and lightweight runtimes; proactive mechanism documented.
 - Trigger: schedules / webhooks / app events.
 - Boundary: Bots depend on local CLIs such as Claude, Codex or Grok, or compatible model providers; the cloud desktop, Composio and enterprise features carry separate service or license boundaries.
-- Current maintenance status: Commits within the last 90 days; 4193 commits / 30 days, 15931 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 4165 commits / 30 days, 16209 commits / 90 days.
 - License: [Apache-2.0 (except enterprise/)](https://github.com/milind-soni/OpenMausBot/blob/083fd7b51405e6d0c01e189b2f65ab0322509b5a/README.md#L519); Apache-2.0 open-source edition once enterprise/ is removed; enterprise/ is separately source-available, production use requires a license key, and redistribution or hosting for third parties is prohibited.
 - Feature verified: 2026-11-06; [Source 1](https://github.com/milind-soni/OpenMausBot/blob/083fd7b51405e6d0c01e189b2f65ab0322509b5a/README.md#L73) · [Source 2](https://github.com/milind-soni/OpenMausBot/blob/083fd7b51405e6d0c01e189b2f65ab0322509b5a/README.md#L413) · [Source 3](https://github.com/milind-soni/OpenMausBot/blob/083fd7b51405e6d0c01e189b2f65ab0322509b5a/README.md#L519).
 
@@ -77,7 +77,7 @@ Assistant operated through messaging channels; runs agents inside containers and
 - Category: Resident personal assistants and lightweight runtimes; proactive mechanism documented.
 - Trigger: scheduled / script gates.
 - Boundary: The execution environment is a container, which does not establish arbitrary host-desktop control.
-- Current maintenance status: Commits within the last 90 days; 61 commits / 30 days, 390 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 60 commits / 30 days, 382 commits / 90 days.
 - License: [MIT](https://api.github.com/repos/nanocoai/nanoclaw/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/nanocoai/nanoclaw/blob/f7440e85f8b2a75b17fc9a08f0cc6aacf723a1e2/README.md#L65).
 
@@ -90,7 +90,7 @@ Self-hostable persistent bot and team computer workspace with user-chosen models
 - Category: Resident personal assistants and lightweight runtimes; proactive mechanism documented.
 - Trigger: routines.
 - Boundary: Private computer, team computer and container capabilities differ by configuration.
-- Current maintenance status: Commits within the last 90 days; 3488 commits / 30 days, 7857 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 3569 commits / 30 days, 7987 commits / 90 days.
 - License: [Apache-2.0](https://api.github.com/repos/elie222/rakazo/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/elie222/rakazo/blob/ed67158935a95b6153aad6c9cd874c6cc8d2413d/README.md#L24).
 
@@ -103,7 +103,7 @@ Personal agent across phone and computer, combining memory, background goals and
 - Category: Resident personal assistants and lightweight runtimes; proactive mechanism documented.
 - Trigger: goal checks / routines.
 - Boundary: Device capabilities and background-run conditions vary by platform; the paper and the software are listed as separate entries.
-- Current maintenance status: Commits within the last 90 days; 537 commits / 30 days, 3039 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 535 commits / 30 days, 2934 commits / 90 days.
 - License: [GPL-3.0](https://api.github.com/repos/nano-muse/nanoMuse/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/nano-muse/nanoMuse/blob/57f5c5abed2d66fa19ab8fc39fd52eb365e4f14d/README.md#L80).
 
@@ -129,7 +129,7 @@ Personal agent service integrating memory, voice, messaging, browser and schedul
 - Category: Resident personal assistants and lightweight runtimes; proactive mechanism documented.
 - Trigger: cron.
 - Boundary: Models and the needed integrations must be configured by the user.
-- Current maintenance status: Commits within the last 90 days; 114 commits / 30 days, 130 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 116 commits / 30 days, 132 commits / 90 days.
 - License: [MIT](https://api.github.com/repos/moltis-org/moltis/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/moltis-org/moltis/blob/8a12400dc10551dfb9a6b568414b91a343ef2d5d/README.md#L28).
 
@@ -142,9 +142,22 @@ Combines persistent task state with cross-device work, waking the agent through 
 - Category: Resident personal assistants and lightweight runtimes; proactive mechanism documented.
 - Trigger: routines / event loops.
 - Boundary: The cloud runtime environment and local device connections are separate components.
-- Current maintenance status: Commits within the last 90 days; 33 commits / 30 days, 44 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 31 commits / 30 days, 45 commits / 90 days.
 - License: [AGPL-3.0](https://api.github.com/repos/AFK-surf/Comma/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/AFK-surf/Comma/blob/66ab3dc92475005aea9afd123df36a28e4ef86ab/README.md#L64).
+
+<a id="maikunari--mame"></a>
+
+## [Mame](https://github.com/maikunari/mame)
+
+Lightweight resident assistant with persistent memory and messaging channels that can orchestrate coding agents.
+
+- Category: Resident personal assistants and lightweight runtimes; proactive mechanism documented.
+- Trigger: cron / heartbeat.
+- Boundary: Best treated as a small implementation reference; the maintenance score does not indicate maturity.
+- Current maintenance status: Commits within the last 90 days; 1 commits / 30 days, 1 commits / 90 days.
+- License: [README declares MIT](https://github.com/maikunari/mame/blob/20901dd3cbdf3da11e3edcf2c8b4a8ff3b47134c/README.md); License full text not found; kept as a candidate and excluded from the open-license shortlist.
+- Feature verified: 2026-11-05; [Source 1](https://github.com/maikunari/mame/blob/20901dd3cbdf3da11e3edcf2c8b4a8ff3b47134c/README.md#L300).
 
 <a id="sipeed--picoclaw"></a>
 
@@ -185,19 +198,6 @@ Pi-based resident personal operations assistant with persistent memory and perio
 - License: [MIT](https://api.github.com/repos/mikeyobrien/rho/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/mikeyobrien/rho/blob/073a3ee8a5dc0efd5dd32d773a760575ed38abc7/README.md#L34).
 
-<a id="maikunari--mame"></a>
-
-## [Mame](https://github.com/maikunari/mame)
-
-Lightweight resident assistant with persistent memory and messaging channels that can orchestrate coding agents.
-
-- Category: Resident personal assistants and lightweight runtimes; proactive mechanism documented.
-- Trigger: cron / heartbeat.
-- Boundary: Best treated as a small implementation reference; the maintenance score does not indicate maturity.
-- Current maintenance status: No commits for 91–365 days; 0 commits / 30 days, 0 commits / 90 days.
-- License: [README declares MIT](https://github.com/maikunari/mame/blob/20901dd3cbdf3da11e3edcf2c8b4a8ff3b47134c/README.md); License full text not found; kept as a candidate and excluded from the open-license shortlist.
-- Feature verified: 2026-11-05; [Source 1](https://github.com/maikunari/mame/blob/20901dd3cbdf3da11e3edcf2c8b4a8ff3b47134c/README.md#L300).
-
 <a id="copilotkit--openbot"></a>
 
 ## [OpenBot](https://github.com/CopilotKit/OpenBot)
@@ -207,7 +207,7 @@ Self-hosted AI coworker platform giving AG-UI agents a dedicated browser, file w
 - Category: Workspace and context assistants; proactive mechanism documented.
 - Trigger: scheduled routines / user-initiated.
 - Boundary: OpenBot handles the computer environment, policy, auditing and scheduling; agent capability comes from the connected AG-UI endpoint, and persistent sessions and memory depend on CopilotKit Intelligence.
-- Current maintenance status: Commits within the last 90 days; 2054 commits / 30 days, 3367 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 2133 commits / 30 days, 3522 commits / 90 days.
 - License: [MIT](https://api.github.com/repos/CopilotKit/OpenBot/license); Identified via GitHub licenseInfo; deployment and license terms of CopilotKit Intelligence count separately.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/CopilotKit/OpenBot/blob/5b94b6aa881fb7829abd4c931489415c28815122/README.md#L251) · [Source 2](https://github.com/CopilotKit/OpenBot/blob/5b94b6aa881fb7829abd4c931489415c28815122/README.md#L52).
 
@@ -220,7 +220,7 @@ Desktop and self-hosted workspace centralizing named AI coworkers, team delegati
 - Category: Workspace and context assistants; proactive mechanism documented.
 - Trigger: scheduled / webhook / manual routines.
 - Boundary: The project is still in early development; self-hosted services and computer/browser capabilities are experimental; the hosted version is a separate product; models and accounts must be provided by the user; some integrations support only Claude or Codex.
-- Current maintenance status: Commits within the last 90 days; 316 commits / 30 days, 1228 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 297 commits / 30 days, 1228 commits / 90 days.
 - License: [Apache-2.0](https://api.github.com/repos/Anil-matcha/suparagent/license); Identified via GitHub licenseInfo; the hosted service, third-party engines, Composio and model providers follow their own terms.
 - Feature verified: 2026-11-11; [Source 1](https://github.com/Anil-matcha/suparagent/blob/6fdd8ea6ccbe5d27edf5aff3a230a04ad3ee5ed9/README.md#L3) · [Source 2](https://github.com/Anil-matcha/suparagent/blob/6fdd8ea6ccbe5d27edf5aff3a230a04ad3ee5ed9/README.md#L71) · [Source 3](https://github.com/Anil-matcha/suparagent/blob/6fdd8ea6ccbe5d27edf5aff3a230a04ad3ee5ed9/README.md#L183).
 
@@ -233,7 +233,7 @@ Isolates files, memory and skills per workspace, with background task discovery 
 - Category: Workspace and context assistants; proactive mechanism documented.
 - Trigger: always-on task discovery.
 - Boundary: The benchmarks in the README are author-reported; this repository does not fold them into cross-project capability rankings.
-- Current maintenance status: Commits within the last 90 days; 285 commits / 30 days, 924 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 285 commits / 30 days, 911 commits / 90 days.
 - License: [AGPL-3.0](https://api.github.com/repos/OpenBMB/PilotDeck/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/OpenBMB/PilotDeck/blob/2865f05b1722c7473ea8a9dda317a92fb8c92dd8/README.md#L97).
 
@@ -259,7 +259,7 @@ Open-source app with a personal agent interface, browser and workspace.
 - Category: Workspace and context assistants; adjacent capability.
 - Trigger: background task worker; autonomous triggering unverified.
 - Boundary: A background worker is not autonomous initiation; some connectors and actions are still on the roadmap.
-- Current maintenance status: Commits within the last 90 days; 1 commits / 30 days, 89 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 1 commits / 30 days, 87 commits / 90 days.
 - License: [MIT](https://api.github.com/repos/CopilotKit/openfuse/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/CopilotKit/openfuse/blob/a4944f4c471d3dc93b8bfc060b5da309b5216ab2/README.md#L43).
 
@@ -298,7 +298,7 @@ Extends DeepSeek Harness into a desktop app and plugin with memory, group chat a
 - Category: Proactive plugins and scheduling extensions; adjacent capability.
 - Trigger: persistent bot / group chat; autonomous wake-up unverified.
 - Boundary: The homepage does not confirm an independent scheduling mechanism; long-lived sessions must not be equated with proactive initiation.
-- Current maintenance status: Commits within the last 90 days; 3700 commits / 30 days, 9860 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 3386 commits / 30 days, 9860 commits / 90 days.
 - License: [Apache-2.0](https://api.github.com/repos/Fei-Craft/DS-Bot/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/Fei-Craft/DS-Bot/blob/71d344bf193f3f18185f25de3d8e5c483046910a/README.md#L41).
 
@@ -311,7 +311,7 @@ Adds proactive wake-ups to DeepSeek Harness that can still fire after a session 
 - Category: Proactive plugins and scheduling extensions; proactive mechanism documented.
 - Trigger: host-level once / interval / cron.
 - Boundary: Depends on the host running and on version compatibility; includes do-not-disturb and notification-budget settings.
-- Current maintenance status: Commits within the last 90 days; 0 commits / 30 days, 22 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 0 commits / 30 days, 21 commits / 90 days.
 - License: [MIT](https://github.com/john-walks-slow/dsh-proactive/blob/cae01f36b8aa6af2979ef138e9f8b2b62e6af0f9/packages/dsh-proactive/LICENSE); Plugin subdirectory LICENSE verified manually.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/john-walks-slow/dsh-proactive/blob/cae01f36b8aa6af2979ef138e9f8b2b62e6af0f9/README.md#L1).
 
@@ -363,7 +363,7 @@ Extensible agent harness for building resident assistants via SDK, RPC and plugi
 - Category: Extensible harnesses and persistent runtime bases; adjacent capability.
 - Trigger: needs upstream scheduling / extensions.
 - Boundary: The old address badlogic/pi-mono now redirects; can be paired with rho or murmur.
-- Current maintenance status: Commits within the last 90 days; 6962 commits / 30 days, 9598 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 6645 commits / 30 days, 9571 commits / 90 days.
 - License: [MIT](https://api.github.com/repos/earendil-works/pi/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/earendil-works/pi/blob/fcebc099565d8f30c15b321ff6a1af5f34d89400/README.md#L15).
 
@@ -376,7 +376,7 @@ Agent execution base with a plugin architecture, suited to attaching bots and pr
 - Category: Extensible harnesses and persistent runtime bases; adjacent capability.
 - Trigger: needs host plugins to provide the proactive mechanism.
 - Boundary: Developer preview; plugin compatibility needs verification.
-- Current maintenance status: Commits within the last 90 days; 3006 commits / 30 days, 12103 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 2811 commits / 30 days, 12059 commits / 90 days.
 - License: [MIT](https://api.github.com/repos/deepseek-ai/deepseek-harness/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/deepseek-ai/deepseek-harness/blob/fcc0ad462172522aaf5c93a7b2e01f6b9f0b0159/README.md#L7).
 
@@ -389,7 +389,7 @@ Agents with persistent memory that form a resident assistant through remote envi
 - Category: Extensible harnesses and persistent runtime bases; proactive mechanism documented.
 - Trigger: remote environments / cron.
 - Boundary: Official migration target for LettaBot; needs remote environments plus scheduling configuration.
-- Current maintenance status: Commits within the last 90 days; 477 commits / 30 days, 1074 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 480 commits / 30 days, 1086 commits / 90 days.
 - License: [Apache-2.0](https://api.github.com/repos/letta-ai/letta-code/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/letta-ai/letta-code/blob/e6d6cc27ef1111da80e919dc1cef179613894b66/README.md#L29) · [Source 2](https://docs.letta.com/letta-code/scheduling) · [Source 3](https://docs.letta.com/letta-code/scheduling).
 
@@ -402,7 +402,7 @@ Gives agents web-page understanding and browser execution.
 - Category: Computer and browser control components; adjacent capability.
 - Trigger: on-demand browser tasks.
 - Boundary: Primarily browser-scoped; does not establish proactive scheduling or full desktop control.
-- Current maintenance status: Commits within the last 90 days; 116 commits / 30 days, 935 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 116 commits / 30 days, 917 commits / 90 days.
 - License: [MIT](https://api.github.com/repos/browser-use/browser-use/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/browser-use/browser-use/blob/b49a68e4060acb226da8f784194fef301c53a6d7/README.md#L1).
 
@@ -415,7 +415,7 @@ MCP service exposing Windows computer-operation capabilities to agents.
 - Category: Computer and browser control components; adjacent capability.
 - Trigger: invoked by the host.
 - Boundary: The control component is not itself a resident personal assistant; models, memory and triggers must be attached externally.
-- Current maintenance status: Commits within the last 90 days; 179 commits / 30 days, 352 commits / 90 days.
+- Current maintenance status: Commits within the last 90 days; 180 commits / 30 days, 352 commits / 90 days.
 - License: [MIT](https://api.github.com/repos/CursorTouch/Windows-MCP/license); Identified via GitHub licenseInfo; licenses of attached data or model weights are not inferred.
 - Feature verified: 2026-11-05; [Source 1](https://github.com/CursorTouch/Windows-MCP/blob/9ab92bca2772dfb53ae3ed4feb98dac22c5b3dea/README.md#L25).
 
